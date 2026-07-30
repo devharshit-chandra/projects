@@ -1,0 +1,1501 @@
+Student_ID,Major_Group,Study_Hours_Per_Day,Screen_Time_Hours,Sleep_Hours_Per_Night,Exercise_Days_Per_Week,Attendance_Percentage,Part_Time_Job,Stress_Level_Score,Current_GPA,Performance_Tier
+10001,STEM,0.5,2.7,8.1,0,81.9,Yes,4,2.45,Pass
+10002,Arts,6.2,3.2,8.0,2,87.8,No,4,3.25,First Class
+10003,Business,1.8,5.9,7.3,5,86.0,No,5,2.74,Pass
+10004,Humanities,1.5,3.1,6.7,3,80.8,No,5,2.61,Pass
+10005,STEM,4.7,5.6,7.1,1,83.1,Yes,5,3.1,First Class
+10006,STEM,6.4,2.3,8.4,2,90.1,Yes,4,3.78,Distinction
+10007,STEM,5.2,6.3,7.1,1,89.7,Yes,6,3.25,First Class
+10008,Business,4.2,2.6,7.7,2,82.3,Yes,4,2.81,First Class
+10009,Humanities,4.2,5.8,8.1,3,90.8,No,4,3.22,First Class
+10010,Business,4.5,5.9,6.9,3,80.3,No,4,3.1,First Class
+10011,STEM,4.4,3.5,6.7,1,85.0,No,5,3.0,First Class
+10012,Arts,3.8,5.8,7.3,4,85.6,No,5,3.06,First Class
+10013,Business,3.6,5.3,7.2,2,83.8,Yes,5,2.66,Pass
+10014,STEM,3.4,3.8,7.1,2,83.8,Yes,4,3.05,First Class
+10015,STEM,2.6,3.0,7.8,2,92.6,No,6,2.67,Pass
+10016,STEM,3.2,1.3,8.5,2,82.4,Yes,2,2.79,Pass
+10017,STEM,1.5,5.4,7.6,2,93.5,Yes,3,2.73,Pass
+10018,Humanities,3.4,2.0,8.2,2,87.8,No,4,3.04,First Class
+10019,Humanities,2.3,5.0,8.9,2,85.1,Yes,4,2.76,Pass
+10020,STEM,2.2,4.3,7.5,1,86.5,Yes,5,2.59,Pass
+10021,Humanities,3.7,6.0,7.6,3,96.6,No,6,3.01,First Class
+10022,STEM,5.2,4.3,7.2,2,84.2,No,6,2.99,First Class
+10023,STEM,4.6,4.2,7.0,0,83.0,Yes,3,3.12,First Class
+10024,STEM,1.6,6.1,7.1,3,80.9,Yes,5,2.68,Pass
+10025,Humanities,2.3,5.4,7.2,4,84.9,No,5,2.67,Pass
+10026,Business,4.6,5.4,7.7,4,80.7,Yes,6,3.15,First Class
+10027,STEM,2.3,5.6,9.2,2,84.9,No,7,2.84,First Class
+10028,Humanities,3.2,2.0,7.5,0,92.7,Yes,5,2.9,First Class
+10029,Humanities,4.2,6.2,7.1,2,87.6,Yes,5,3.02,First Class
+10030,STEM,2.3,5.9,7.5,0,83.6,No,4,3.03,First Class
+10031,Humanities,3.6,3.0,8.2,4,83.9,No,3,3.2,First Class
+10032,STEM,1.9,4.4,7.9,1,87.9,Yes,4,2.46,Pass
+10033,STEM,2.8,4.7,8.6,1,82.0,Yes,5,2.79,Pass
+10034,Arts,3.9,4.6,5.9,2,94.0,Yes,5,3.1,First Class
+10035,Arts,1.6,5.4,5.9,2,91.6,Yes,4,2.82,First Class
+10036,Business,4.0,7.4,6.8,3,87.9,No,5,2.91,First Class
+10037,STEM,3.5,6.7,8.1,2,86.1,No,6,2.75,Pass
+10038,STEM,4.2,2.4,6.8,1,91.1,No,4,3.04,First Class
+10039,Business,3.8,5.9,5.3,1,90.9,No,6,2.9,First Class
+10040,Humanities,5.1,7.2,7.6,2,84.9,No,6,3.28,First Class
+10041,STEM,3.7,5.5,7.7,0,84.3,No,7,2.68,Pass
+10042,Humanities,3.0,6.8,6.6,2,80.3,Yes,6,2.61,Pass
+10043,STEM,3.6,8.4,6.4,2,88.0,Yes,6,2.67,Pass
+10044,Arts,4.2,6.6,6.6,3,89.6,No,5,3.25,First Class
+10045,STEM,3.6,5.2,7.6,4,80.9,No,5,3.04,First Class
+10046,Business,3.5,6.7,6.9,4,84.4,No,3,2.93,First Class
+10047,STEM,2.7,5.1,8.0,4,79.8,No,4,2.65,Pass
+10048,Humanities,2.7,4.8,5.6,1,81.7,No,5,2.78,Pass
+10049,Humanities,1.8,4.2,7.2,0,86.4,Yes,3,2.92,First Class
+10050,STEM,5.6,7.6,6.3,1,85.8,No,5,3.35,First Class
+10051,Arts,2.0,3.3,7.7,4,83.2,Yes,5,2.51,Pass
+10052,Business,2.7,7.6,6.9,5,78.7,No,6,2.37,Pass
+10053,Arts,2.6,5.7,8.1,4,85.9,Yes,5,2.6,Pass
+10054,Business,4.6,2.3,6.6,0,87.3,No,4,3.17,First Class
+10055,Humanities,3.1,5.5,7.6,4,82.9,No,5,2.71,Pass
+10056,Arts,5.0,1.0,8.5,2,87.2,No,4,3.27,First Class
+10057,STEM,2.7,5.9,8.8,0,86.0,No,5,2.7,Pass
+10058,STEM,3.8,6.4,7.0,2,83.3,No,4,2.82,First Class
+10059,STEM,2.5,3.7,8.0,0,79.1,No,6,2.43,Pass
+10060,STEM,6.1,5.0,6.2,2,96.5,No,6,3.75,Distinction
+10061,STEM,2.1,8.3,5.5,1,82.0,Yes,6,2.69,Pass
+10062,STEM,3.9,3.9,8.3,2,86.3,No,3,3.34,First Class
+10063,Business,4.3,2.9,7.8,2,91.2,No,4,3.25,First Class
+10064,STEM,4.0,7.5,8.0,4,100.0,No,5,3.14,First Class
+10065,STEM,3.3,8.3,6.1,3,81.0,Yes,8,2.88,First Class
+10066,Humanities,3.3,4.8,8.0,2,87.8,No,4,2.95,First Class
+10067,STEM,3.6,6.6,8.6,3,83.4,Yes,4,2.96,First Class
+10068,Business,3.3,7.2,7.5,4,83.8,Yes,7,2.79,Pass
+10069,STEM,4.7,3.5,7.9,0,84.7,No,5,2.67,Pass
+10070,Arts,6.2,3.9,7.6,2,84.9,Yes,4,3.64,Distinction
+10071,Business,2.8,7.0,6.2,1,85.2,Yes,7,2.8,Pass
+10072,STEM,1.9,7.8,8.2,0,78.3,No,6,2.53,Pass
+10073,STEM,3.4,5.8,7.0,3,89.9,Yes,5,2.93,First Class
+10074,Business,6.6,3.2,8.0,4,90.1,Yes,5,3.56,Distinction
+10075,Business,2.5,8.4,6.0,1,86.7,Yes,7,2.58,Pass
+10076,Business,5.5,3.8,6.8,3,86.7,No,4,3.4,First Class
+10077,Business,5.5,4.2,8.6,4,87.1,No,5,3.09,First Class
+10078,STEM,2.8,5.4,7.3,4,86.6,No,3,2.93,First Class
+10079,STEM,4.2,7.6,8.2,1,82.4,Yes,8,2.97,First Class
+10080,STEM,5.5,6.3,7.2,4,87.1,Yes,4,3.31,First Class
+10081,Business,3.0,5.5,6.2,1,82.2,Yes,5,2.85,First Class
+10082,Humanities,3.3,5.6,8.1,2,82.3,No,5,2.68,Pass
+10083,STEM,2.8,4.9,7.2,0,76.9,No,5,2.53,Pass
+10084,STEM,2.3,5.8,8.0,0,90.1,Yes,6,2.76,Pass
+10085,STEM,2.7,1.0,8.2,3,82.5,Yes,2,2.95,First Class
+10086,STEM,2.0,4.3,6.7,2,89.1,Yes,5,2.42,Pass
+10087,Business,3.5,5.2,7.7,1,90.5,No,4,3.1,First Class
+10088,Humanities,2.6,2.7,9.5,1,79.9,No,4,2.64,Pass
+10089,Business,3.8,5.5,7.8,3,82.2,No,5,2.89,First Class
+10090,Humanities,1.6,4.4,7.7,0,94.2,No,5,2.52,Pass
+10091,STEM,3.9,8.0,7.9,3,93.7,No,5,2.97,First Class
+10092,Business,4.5,7.6,7.3,0,87.3,Yes,5,3.25,First Class
+10093,Business,1.1,4.0,8.0,1,84.4,Yes,4,2.49,Pass
+10094,Humanities,3.9,4.5,6.9,2,84.2,No,6,2.89,First Class
+10095,Business,5.0,4.7,7.7,2,89.7,No,4,3.27,First Class
+10096,Humanities,2.0,4.0,8.5,2,81.6,No,3,2.74,Pass
+10097,Humanities,5.5,5.2,6.9,1,80.5,No,6,3.24,First Class
+10098,Humanities,4.0,3.4,8.8,5,81.5,No,4,2.98,First Class
+10099,STEM,2.7,2.8,7.9,2,85.3,No,5,2.94,First Class
+10100,STEM,3.4,5.9,6.8,0,81.6,No,4,3.01,First Class
+10101,STEM,4.2,5.9,8.1,2,86.7,No,3,3.19,First Class
+10102,Humanities,3.6,3.4,7.6,4,82.0,Yes,4,2.94,First Class
+10103,STEM,4.1,6.4,7.9,1,83.8,No,4,3.13,First Class
+10104,Humanities,2.4,3.7,7.6,0,88.3,No,4,2.84,First Class
+10105,Arts,3.7,5.3,7.5,3,87.4,No,4,3.17,First Class
+10106,STEM,1.8,6.3,7.8,2,84.1,No,6,2.69,Pass
+10107,Humanities,3.4,4.7,7.8,2,89.6,No,4,2.83,First Class
+10108,Business,2.4,5.6,6.1,0,86.8,Yes,6,2.55,Pass
+10109,STEM,2.6,3.9,7.0,0,90.9,No,5,2.75,Pass
+10110,STEM,5.0,4.4,8.2,2,86.1,Yes,5,3.36,First Class
+10111,STEM,4.8,4.4,7.5,1,86.1,No,4,2.94,First Class
+10112,STEM,4.2,3.5,7.4,2,81.9,No,5,3.06,First Class
+10113,Arts,2.2,4.5,6.8,2,82.9,Yes,4,2.73,Pass
+10114,Business,3.1,2.0,7.3,1,89.6,Yes,5,3.08,First Class
+10115,Humanities,5.0,3.9,6.2,4,93.1,No,4,3.34,First Class
+10116,Business,3.7,4.3,7.6,3,90.2,Yes,3,2.89,First Class
+10117,Business,6.3,4.3,7.1,3,82.4,Yes,5,3.23,First Class
+10118,STEM,4.0,4.4,7.0,0,91.1,No,4,2.95,First Class
+10119,Business,3.7,4.7,7.6,0,79.1,No,5,2.77,Pass
+10120,Humanities,3.1,5.7,7.7,2,89.3,Yes,7,2.79,Pass
+10121,Business,3.7,6.4,8.8,1,84.9,No,4,2.79,Pass
+10122,Business,3.3,3.6,6.7,5,88.8,No,5,3.16,First Class
+10123,STEM,4.3,2.6,8.7,1,81.9,No,2,2.94,First Class
+10124,STEM,4.6,2.9,8.5,2,92.3,No,4,3.46,First Class
+10125,STEM,2.6,3.9,7.2,2,79.2,Yes,4,2.89,First Class
+10126,Humanities,1.9,4.2,7.9,2,81.6,Yes,4,2.75,Pass
+10127,Business,1.3,3.4,7.6,0,79.6,Yes,3,2.4,Pass
+10128,Business,4.1,2.5,8.1,2,79.9,No,4,3.02,First Class
+10129,STEM,2.2,4.0,8.9,1,85.0,No,5,2.48,Pass
+10130,Humanities,0.9,5.1,8.1,4,90.3,No,5,2.67,Pass
+10131,Humanities,4.0,5.9,7.8,0,97.4,No,4,3.2,First Class
+10132,STEM,6.5,3.8,7.3,4,90.2,No,6,3.42,First Class
+10133,STEM,3.5,4.1,6.7,3,90.7,No,4,2.85,First Class
+10134,STEM,4.5,3.1,7.7,1,88.3,No,2,2.89,First Class
+10135,Arts,3.6,4.7,8.5,3,88.3,Yes,5,2.82,First Class
+10136,STEM,3.4,3.3,6.8,0,84.7,Yes,3,3.12,First Class
+10137,Humanities,4.6,5.8,6.7,5,88.3,No,6,3.04,First Class
+10138,Business,3.2,1.6,8.2,2,87.9,No,3,2.95,First Class
+10139,STEM,3.8,4.2,7.0,1,84.3,No,5,3.04,First Class
+10140,Arts,3.9,5.3,6.9,2,86.4,No,6,3.21,First Class
+10141,Arts,2.7,5.1,7.3,0,85.0,Yes,4,3.01,First Class
+10142,STEM,4.7,9.6,5.9,5,90.9,No,7,3.0,First Class
+10143,Humanities,3.3,5.4,6.8,0,81.7,No,5,2.52,Pass
+10144,STEM,2.6,3.0,8.4,3,84.9,No,5,3.09,First Class
+10145,STEM,4.1,4.6,6.7,2,94.6,No,4,3.54,Distinction
+10146,STEM,2.4,1.6,7.0,4,89.6,No,3,2.89,First Class
+10147,Humanities,3.5,4.7,7.2,1,91.6,No,5,2.81,First Class
+10148,Humanities,3.5,3.3,8.3,2,86.3,No,3,3.14,First Class
+10149,STEM,4.8,6.4,7.2,2,89.0,No,6,3.16,First Class
+10150,STEM,4.1,3.8,7.4,3,90.9,No,3,3.17,First Class
+10151,Arts,3.5,4.6,7.7,0,92.4,Yes,7,3.07,First Class
+10152,STEM,4.5,3.7,6.5,1,79.6,Yes,3,3.12,First Class
+10153,STEM,5.2,7.9,7.4,1,82.9,Yes,6,2.97,First Class
+10154,Humanities,4.2,4.2,7.9,3,92.2,Yes,4,3.11,First Class
+10155,Arts,3.5,8.1,6.8,1,85.1,No,8,2.88,First Class
+10156,STEM,1.9,6.3,8.2,2,81.6,No,4,2.7,Pass
+10157,Business,2.2,5.7,6.7,1,79.6,Yes,7,2.54,Pass
+10158,Business,3.1,5.5,8.3,4,83.5,Yes,5,2.94,First Class
+10159,STEM,2.8,5.5,7.6,4,79.7,Yes,5,2.63,Pass
+10160,Business,3.3,1.3,7.9,2,94.3,No,2,3.14,First Class
+10161,STEM,3.6,4.3,7.7,2,86.2,No,5,2.43,Pass
+10162,Humanities,4.1,6.3,7.3,1,86.7,No,5,2.99,First Class
+10163,Humanities,3.4,4.7,8.5,0,88.5,No,6,3.03,First Class
+10164,Humanities,4.1,2.3,7.2,1,90.7,Yes,3,3.13,First Class
+10165,STEM,3.6,4.7,7.1,3,90.1,Yes,5,2.94,First Class
+10166,Business,1.1,7.9,8.0,2,87.6,Yes,5,2.35,Pass
+10167,STEM,2.4,7.0,6.9,4,82.3,No,5,2.82,First Class
+10168,STEM,3.3,4.7,8.3,2,84.8,No,5,2.95,First Class
+10169,STEM,2.0,6.5,8.6,3,87.5,No,6,2.78,Pass
+10170,Humanities,4.2,4.1,7.4,2,85.0,No,6,2.75,Pass
+10171,Business,5.3,1.7,8.5,2,88.4,No,1,3.41,First Class
+10172,STEM,5.0,3.1,7.0,1,89.6,Yes,5,3.19,First Class
+10173,Humanities,3.2,7.6,7.7,2,89.0,Yes,8,2.75,Pass
+10174,STEM,5.3,4.3,7.7,2,81.2,No,4,3.12,First Class
+10175,Humanities,3.7,4.4,8.0,3,89.3,No,6,2.9,First Class
+10176,STEM,3.1,4.3,7.3,4,84.8,Yes,4,2.99,First Class
+10177,Business,2.8,8.2,6.0,1,88.1,No,5,2.53,Pass
+10178,STEM,3.1,7.7,7.5,0,88.9,No,6,3.14,First Class
+10179,Arts,3.0,8.8,5.6,2,92.1,No,8,2.88,First Class
+10180,STEM,3.7,4.5,7.4,2,91.9,No,4,3.09,First Class
+10181,STEM,3.7,5.3,8.2,1,91.8,No,4,3.21,First Class
+10182,STEM,3.5,2.1,8.1,3,92.0,No,4,2.83,First Class
+10183,Arts,4.0,7.5,8.5,5,88.0,No,5,2.93,First Class
+10184,Business,4.9,2.7,8.6,4,88.0,No,4,3.23,First Class
+10185,STEM,4.6,5.2,7.0,1,91.1,Yes,5,3.4,First Class
+10186,Business,1.7,2.8,8.0,4,87.0,No,4,2.64,Pass
+10187,Business,0.5,3.7,7.9,3,81.4,Yes,4,2.43,Pass
+10188,Humanities,4.6,3.3,6.7,2,89.2,Yes,5,3.1,First Class
+10189,Humanities,1.9,3.7,7.2,2,84.1,No,3,2.73,Pass
+10190,STEM,3.2,3.8,7.4,3,82.5,No,6,3.05,First Class
+10191,STEM,2.1,3.8,6.4,2,89.7,No,4,2.91,First Class
+10192,Business,1.3,6.3,7.5,2,83.8,Yes,6,2.43,Pass
+10193,Arts,4.1,2.8,7.7,2,95.2,Yes,4,3.33,First Class
+10194,Humanities,4.4,5.2,6.3,2,80.8,No,5,3.08,First Class
+10195,STEM,2.8,7.0,7.6,1,83.1,Yes,5,2.83,First Class
+10196,STEM,0.5,3.9,8.4,4,82.7,Yes,3,2.58,Pass
+10197,Business,2.8,3.5,8.0,3,90.0,No,2,3.14,First Class
+10198,Business,4.0,4.4,7.4,2,88.4,Yes,3,3.08,First Class
+10199,Business,1.7,6.9,7.8,0,85.3,No,5,2.68,Pass
+10200,Business,3.7,5.1,8.0,2,82.0,No,5,2.85,First Class
+10201,Humanities,3.5,3.8,8.0,0,81.6,Yes,5,2.71,Pass
+10202,STEM,4.2,5.7,6.9,0,88.3,No,5,3.05,First Class
+10203,STEM,3.6,2.8,8.1,2,80.9,No,3,2.95,First Class
+10204,Business,2.3,6.0,8.3,2,82.7,No,3,2.47,Pass
+10205,Humanities,4.9,5.5,7.0,2,89.9,No,6,3.34,First Class
+10206,STEM,3.3,4.2,9.2,0,82.0,Yes,5,2.4,Pass
+10207,STEM,3.5,3.3,7.5,2,92.6,No,5,3.41,First Class
+10208,Business,2.4,3.2,7.9,1,89.8,No,5,3.02,First Class
+10209,STEM,3.0,5.8,7.0,5,79.3,Yes,6,2.65,Pass
+10210,STEM,2.4,7.0,7.5,2,81.2,Yes,7,2.57,Pass
+10211,Humanities,3.3,3.7,6.6,3,76.8,Yes,5,2.8,Pass
+10212,Business,5.6,5.6,7.0,1,85.5,Yes,6,3.16,First Class
+10213,Business,1.9,1.0,7.5,0,87.3,No,3,2.76,Pass
+10214,STEM,1.6,3.7,8.0,5,82.2,Yes,3,2.58,Pass
+10215,Business,5.3,4.7,8.2,1,90.2,Yes,4,3.34,First Class
+10216,STEM,3.2,3.2,8.3,2,79.8,No,4,2.86,First Class
+10217,STEM,2.7,3.1,6.2,2,88.4,Yes,4,2.64,Pass
+10218,Business,4.7,3.6,9.2,0,85.5,No,6,3.12,First Class
+10219,Humanities,2.8,5.3,7.8,3,85.4,No,5,2.81,First Class
+10220,Business,5.7,4.5,7.0,2,88.5,Yes,6,3.34,First Class
+10221,Business,4.3,1.0,8.2,1,82.1,No,2,3.08,First Class
+10222,Humanities,2.9,1.0,8.3,0,80.9,No,3,3.0,First Class
+10223,STEM,6.1,3.7,7.2,1,93.2,No,3,3.52,Distinction
+10224,STEM,2.8,5.6,7.7,4,86.9,Yes,4,2.87,First Class
+10225,STEM,4.4,1.0,7.7,3,91.5,No,4,3.41,First Class
+10226,STEM,3.9,3.9,7.4,1,87.9,No,4,3.03,First Class
+10227,Arts,5.1,3.9,7.2,0,88.6,No,5,3.26,First Class
+10228,STEM,5.4,7.3,6.1,3,81.5,Yes,6,3.13,First Class
+10229,Business,3.5,4.1,7.8,2,85.2,No,4,3.14,First Class
+10230,Humanities,2.6,5.5,8.0,2,85.0,No,7,2.63,Pass
+10231,Business,4.1,5.1,7.9,2,94.7,No,5,3.36,First Class
+10232,Humanities,2.7,1.0,8.8,1,88.0,No,4,2.83,First Class
+10233,Humanities,5.9,6.2,7.5,3,95.2,No,5,3.37,First Class
+10234,Humanities,3.7,5.2,7.2,5,88.8,No,6,3.07,First Class
+10235,STEM,3.1,5.7,8.1,1,82.8,No,6,2.72,Pass
+10236,Business,3.7,11.9,5.6,2,86.9,No,8,2.94,First Class
+10237,STEM,1.9,1.0,7.6,2,85.2,Yes,1,2.37,Pass
+10238,STEM,2.3,7.9,6.5,2,81.0,No,6,2.59,Pass
+10239,Humanities,4.9,4.3,8.4,1,86.4,No,5,3.1,First Class
+10240,STEM,2.7,5.3,8.2,3,84.4,Yes,5,2.59,Pass
+10241,Arts,2.2,4.7,8.0,2,91.1,No,5,2.69,Pass
+10242,Arts,4.1,4.0,8.4,2,78.6,Yes,2,2.95,First Class
+10243,Arts,4.9,3.8,7.1,1,92.7,No,4,3.32,First Class
+10244,STEM,4.4,5.4,7.7,1,83.5,No,5,2.82,First Class
+10245,STEM,4.7,2.1,7.9,0,82.1,Yes,4,3.17,First Class
+10246,Arts,2.6,6.2,8.0,3,89.8,No,6,2.97,First Class
+10247,Humanities,1.8,4.1,7.7,1,87.1,Yes,4,2.7,Pass
+10248,Arts,5.3,2.8,7.6,3,93.4,No,4,3.51,Distinction
+10249,Arts,3.1,4.0,8.1,2,88.9,No,4,3.09,First Class
+10250,Business,3.2,7.1,7.9,2,94.1,Yes,4,3.19,First Class
+10251,STEM,5.1,3.8,7.2,2,90.3,Yes,2,3.67,Distinction
+10252,STEM,4.2,5.4,7.4,2,86.4,Yes,5,2.96,First Class
+10253,Business,4.0,3.5,7.0,0,88.2,No,4,2.97,First Class
+10254,STEM,6.1,6.2,5.5,1,94.3,No,5,3.62,Distinction
+10255,STEM,2.7,6.0,7.6,3,82.2,Yes,4,2.89,First Class
+10256,Humanities,4.6,8.1,7.5,3,84.9,Yes,7,3.16,First Class
+10257,Arts,3.6,4.5,7.8,1,85.0,Yes,4,3.23,First Class
+10258,Business,3.8,6.0,6.0,2,78.2,No,6,2.82,First Class
+10259,Humanities,5.3,5.0,7.2,1,89.0,No,7,3.29,First Class
+10260,STEM,4.1,7.1,5.7,1,79.4,Yes,4,2.82,First Class
+10261,Humanities,4.1,3.5,8.7,0,87.2,No,3,3.45,First Class
+10262,Arts,4.8,6.1,6.6,4,91.2,Yes,5,3.17,First Class
+10263,STEM,3.1,4.4,8.6,1,83.8,No,6,2.73,Pass
+10264,Humanities,2.5,4.7,8.3,1,91.7,No,3,2.86,First Class
+10265,Business,2.2,5.0,7.0,1,78.9,No,7,2.42,Pass
+10266,Business,1.1,5.3,6.9,0,88.1,No,5,2.41,Pass
+10267,Business,6.0,4.6,7.8,2,91.9,No,4,3.4,First Class
+10268,Business,2.2,5.2,7.0,0,77.7,No,5,2.36,Pass
+10269,STEM,3.2,7.6,7.3,0,96.7,No,5,2.9,First Class
+10270,STEM,3.2,6.6,7.0,2,85.5,Yes,7,3.08,First Class
+10271,Business,3.9,6.4,6.1,1,83.1,Yes,5,3.07,First Class
+10272,Business,4.5,4.0,6.1,3,81.7,Yes,5,3.17,First Class
+10273,Business,4.5,3.2,8.0,2,86.6,No,4,3.35,First Class
+10274,Arts,2.8,6.5,7.0,1,84.9,Yes,5,3.06,First Class
+10275,Humanities,3.3,6.4,7.0,3,86.4,Yes,8,2.5,Pass
+10276,Humanities,3.8,7.5,7.7,0,85.4,No,6,2.74,Pass
+10277,Business,3.2,3.7,8.6,2,88.4,Yes,5,2.8,First Class
+10278,Humanities,5.4,4.4,7.4,2,87.0,No,6,3.18,First Class
+10279,Business,4.1,1.8,7.8,1,79.2,No,2,3.0,First Class
+10280,Business,4.4,4.1,8.0,2,86.7,No,6,2.98,First Class
+10281,Business,4.3,6.6,6.3,4,77.7,No,3,3.04,First Class
+10282,STEM,4.9,4.0,7.8,5,89.3,No,3,3.29,First Class
+10283,STEM,3.7,6.0,7.8,2,82.5,No,5,2.82,First Class
+10284,STEM,1.9,4.5,8.2,2,85.0,Yes,5,2.3,Pass
+10285,Humanities,4.0,5.4,6.1,1,92.0,No,6,2.93,First Class
+10286,STEM,2.7,2.7,7.4,1,81.5,Yes,4,2.68,Pass
+10287,Humanities,2.9,5.0,7.0,2,89.7,Yes,5,2.83,First Class
+10288,Humanities,4.2,1.0,8.2,2,85.3,No,2,2.99,First Class
+10289,STEM,5.0,4.5,7.9,4,95.0,Yes,3,3.33,First Class
+10290,Humanities,3.5,1.9,9.1,2,84.8,No,4,2.79,Pass
+10291,STEM,3.9,7.0,6.9,2,83.3,Yes,6,2.87,First Class
+10292,STEM,5.5,6.2,6.9,2,91.4,Yes,7,3.13,First Class
+10293,Business,3.8,5.6,8.3,3,84.8,Yes,4,2.87,First Class
+10294,STEM,6.6,7.5,7.2,3,86.6,Yes,7,3.23,First Class
+10295,STEM,4.2,3.1,8.7,2,85.1,No,3,3.07,First Class
+10296,Humanities,1.4,7.9,7.4,1,83.5,No,7,2.29,Pass
+10297,Business,4.4,6.5,6.5,3,92.7,No,7,3.25,First Class
+10298,STEM,4.0,4.4,6.7,0,79.0,No,5,2.96,First Class
+10299,Humanities,5.0,6.8,6.1,4,88.1,Yes,6,3.2,First Class
+10300,STEM,4.3,2.8,8.3,2,89.7,Yes,5,3.02,First Class
+10301,STEM,3.3,3.3,8.7,2,86.8,Yes,4,2.98,First Class
+10302,Humanities,2.0,3.7,9.1,2,89.7,No,3,2.89,First Class
+10303,Humanities,3.2,3.8,8.4,3,85.6,No,3,2.98,First Class
+10304,Humanities,2.5,2.9,8.8,0,84.2,No,3,3.02,First Class
+10305,Business,2.8,7.0,6.9,4,87.7,No,7,2.8,Pass
+10306,Arts,4.2,4.3,6.8,2,87.4,No,6,3.17,First Class
+10307,Humanities,5.5,5.4,8.0,1,87.0,No,4,3.37,First Class
+10308,STEM,4.0,3.8,8.0,0,88.8,No,3,3.23,First Class
+10309,Business,2.1,1.5,8.2,2,81.9,Yes,4,2.5,Pass
+10310,STEM,4.0,5.3,7.8,2,84.4,No,4,2.98,First Class
+10311,Humanities,4.9,1.4,8.3,2,85.8,No,4,3.29,First Class
+10312,STEM,2.8,4.7,8.6,3,90.7,No,4,2.96,First Class
+10313,STEM,3.3,2.3,8.9,2,73.1,Yes,5,2.78,Pass
+10314,Arts,3.5,8.4,7.4,5,87.8,No,5,3.1,First Class
+10315,Business,2.6,6.4,8.0,2,85.2,No,6,2.47,Pass
+10316,Business,4.3,5.0,7.9,3,80.4,No,5,2.84,First Class
+10317,Humanities,3.4,7.1,6.9,0,87.3,Yes,6,2.91,First Class
+10318,STEM,4.0,3.3,8.3,2,88.7,No,2,3.07,First Class
+10319,STEM,2.4,5.8,6.5,1,87.3,No,3,3.33,First Class
+10320,STEM,3.0,5.2,8.3,2,75.0,No,4,2.76,Pass
+10321,Humanities,4.4,5.3,6.7,4,92.7,No,5,3.15,First Class
+10322,Business,3.1,7.1,7.5,0,82.7,No,4,2.73,Pass
+10323,Business,5.6,6.1,6.7,0,91.4,Yes,4,3.33,First Class
+10324,STEM,3.0,5.3,7.9,4,88.6,Yes,5,2.86,First Class
+10325,Arts,3.8,1.8,8.0,1,83.0,No,4,2.99,First Class
+10326,Business,4.6,3.1,6.7,3,90.2,No,4,3.15,First Class
+10327,Humanities,1.8,4.6,8.0,2,82.6,Yes,5,2.51,Pass
+10328,Humanities,1.4,5.0,7.3,3,75.4,No,4,2.64,Pass
+10329,Humanities,1.7,2.8,8.6,0,88.7,No,3,2.91,First Class
+10330,STEM,5.0,9.1,6.9,0,84.9,No,8,3.08,First Class
+10331,STEM,2.8,7.5,7.5,2,82.0,Yes,6,2.51,Pass
+10332,Business,6.6,5.9,6.6,4,88.3,Yes,5,3.57,Distinction
+10333,STEM,2.8,4.9,7.2,2,86.5,No,7,2.95,First Class
+10334,STEM,3.7,4.4,7.3,1,86.2,No,3,3.24,First Class
+10335,STEM,5.4,3.1,8.4,2,90.6,No,5,3.45,First Class
+10336,STEM,5.9,4.9,8.6,4,83.7,No,6,3.49,First Class
+10337,Business,6.0,5.3,6.8,3,86.2,No,5,3.39,First Class
+10338,Business,5.0,2.6,8.6,5,87.5,No,4,3.33,First Class
+10339,Humanities,4.7,5.4,5.9,0,95.3,No,4,3.2,First Class
+10340,STEM,4.2,4.5,6.8,0,86.6,No,4,3.14,First Class
+10341,Humanities,4.4,1.4,7.4,2,91.7,No,4,3.42,First Class
+10342,Humanities,2.8,3.3,6.9,3,85.6,Yes,5,2.71,Pass
+10343,STEM,2.5,4.1,6.7,1,83.1,No,6,2.54,Pass
+10344,Humanities,3.5,8.2,7.4,1,85.2,Yes,8,2.82,First Class
+10345,STEM,3.3,5.8,7.3,3,85.3,No,5,2.84,First Class
+10346,Humanities,3.0,2.4,8.3,0,88.0,No,5,2.96,First Class
+10347,Humanities,4.3,5.7,7.9,2,92.7,Yes,5,3.12,First Class
+10348,STEM,4.6,2.0,8.2,2,89.0,Yes,4,3.46,First Class
+10349,STEM,3.6,6.7,7.8,2,91.1,No,6,2.8,Pass
+10350,Humanities,5.3,4.0,7.6,3,84.5,No,5,3.41,First Class
+10351,Humanities,2.1,4.6,6.9,2,82.9,Yes,5,2.5,Pass
+10352,Business,3.3,7.2,8.0,2,83.0,No,4,2.61,Pass
+10353,Business,2.6,2.5,7.6,2,86.4,Yes,3,2.9,First Class
+10354,STEM,1.3,2.3,7.4,2,82.1,Yes,4,2.47,Pass
+10355,STEM,3.4,3.7,7.6,2,89.0,Yes,3,2.88,First Class
+10356,Humanities,3.4,6.7,6.7,1,82.3,Yes,6,2.53,Pass
+10357,STEM,5.3,2.1,7.6,0,88.6,No,4,3.31,First Class
+10358,Humanities,4.3,1.0,8.4,0,89.9,No,3,3.33,First Class
+10359,Arts,2.3,4.0,8.0,1,76.5,No,3,2.72,Pass
+10360,Humanities,5.7,5.8,6.7,2,97.4,No,7,3.43,First Class
+10361,STEM,5.0,7.0,6.9,3,86.8,Yes,8,3.16,First Class
+10362,Humanities,4.2,4.0,8.4,3,78.9,No,4,2.97,First Class
+10363,Humanities,3.2,4.1,8.1,3,86.5,Yes,5,2.68,Pass
+10364,Humanities,2.3,6.9,8.8,2,85.0,No,5,2.47,Pass
+10365,Arts,3.1,1.4,9.0,2,85.3,No,3,2.86,First Class
+10366,STEM,4.8,4.1,8.4,2,91.7,Yes,4,3.26,First Class
+10367,Arts,5.8,5.1,6.5,1,91.9,No,5,3.54,Distinction
+10368,Arts,5.4,5.6,7.9,0,89.6,Yes,6,3.39,First Class
+10369,STEM,2.9,3.9,7.7,2,87.3,No,7,2.86,First Class
+10370,STEM,2.2,4.9,7.3,5,84.2,Yes,3,2.67,Pass
+10371,STEM,3.7,1.0,8.3,1,93.5,No,3,2.94,First Class
+10372,STEM,1.4,3.6,8.6,0,77.7,Yes,3,2.57,Pass
+10373,STEM,3.9,5.6,7.8,3,87.2,No,6,3.03,First Class
+10374,Business,3.3,3.0,7.3,1,86.2,No,3,2.6,Pass
+10375,STEM,2.9,4.9,8.1,3,88.8,Yes,3,2.81,First Class
+10376,STEM,1.6,5.6,7.1,3,80.5,No,6,2.36,Pass
+10377,Business,4.1,4.2,7.8,4,80.0,No,6,2.92,First Class
+10378,STEM,2.9,5.1,7.4,2,86.1,No,5,2.67,Pass
+10379,Business,2.1,3.1,7.8,3,85.6,Yes,4,2.69,Pass
+10380,STEM,0.5,4.4,8.3,2,88.6,Yes,5,2.4,Pass
+10381,STEM,3.5,5.9,6.7,2,81.1,No,7,2.75,Pass
+10382,Business,5.6,5.1,8.8,2,93.4,No,4,3.37,First Class
+10383,Humanities,5.5,3.7,6.4,1,98.1,No,4,3.39,First Class
+10384,Business,3.0,5.2,7.2,2,84.0,Yes,4,2.65,Pass
+10385,Business,2.8,6.1,7.7,2,80.2,No,4,2.8,First Class
+10386,Business,4.1,1.1,8.5,3,85.2,Yes,3,3.19,First Class
+10387,STEM,2.3,6.9,7.3,3,84.8,No,7,2.5,Pass
+10388,STEM,3.9,4.2,7.6,3,88.9,No,5,3.26,First Class
+10389,Business,4.4,5.6,7.7,0,84.9,Yes,6,3.0,First Class
+10390,Business,5.0,7.0,7.0,3,94.2,No,6,3.5,Distinction
+10391,Arts,3.4,2.3,9.0,2,81.6,Yes,4,2.79,Pass
+10392,Humanities,3.3,3.5,8.4,4,78.9,No,3,2.54,Pass
+10393,STEM,2.4,4.3,8.3,4,89.4,No,4,2.89,First Class
+10394,Business,2.5,3.4,7.2,0,75.9,No,4,2.65,Pass
+10395,STEM,3.2,7.9,7.1,3,85.1,Yes,6,2.81,First Class
+10396,Arts,3.9,3.3,7.6,0,99.2,Yes,4,3.13,First Class
+10397,Business,4.6,3.8,7.0,2,87.5,No,4,3.16,First Class
+10398,Humanities,2.5,5.2,7.9,2,80.6,No,4,2.61,Pass
+10399,Business,5.3,2.6,7.5,0,88.1,No,7,3.15,First Class
+10400,Business,3.2,4.1,8.2,3,85.6,Yes,5,2.98,First Class
+10401,STEM,3.5,5.4,6.8,0,86.8,Yes,6,2.93,First Class
+10402,Arts,2.6,4.2,8.9,1,87.8,No,4,2.93,First Class
+10403,Humanities,0.6,4.6,7.1,2,78.6,No,4,2.28,Pass
+10404,Business,4.6,3.8,7.8,3,94.2,No,4,3.22,First Class
+10405,STEM,4.4,2.1,8.5,4,88.2,No,4,3.0,First Class
+10406,Business,3.2,5.4,7.1,3,88.7,No,3,2.92,First Class
+10407,STEM,3.6,8.0,7.7,3,83.8,Yes,4,2.43,Pass
+10408,STEM,4.1,4.8,6.7,2,92.1,Yes,4,3.06,First Class
+10409,Arts,1.6,5.2,8.7,0,82.9,No,5,2.54,Pass
+10410,STEM,2.9,6.0,7.5,0,86.5,No,5,2.9,First Class
+10411,STEM,4.5,2.5,7.5,2,83.6,No,5,3.01,First Class
+10412,Arts,2.0,7.9,7.0,3,80.4,No,5,2.63,Pass
+10413,Arts,3.9,5.2,8.1,2,89.4,No,4,2.75,Pass
+10414,Humanities,1.9,7.7,6.8,3,82.5,Yes,8,2.46,Pass
+10415,Humanities,4.1,3.5,7.3,2,83.5,No,4,2.76,Pass
+10416,Humanities,3.5,8.1,7.0,0,83.6,No,7,2.61,Pass
+10417,STEM,1.6,6.2,6.7,1,86.7,No,8,2.45,Pass
+10418,STEM,4.9,5.8,8.7,3,85.4,No,4,3.39,First Class
+10419,Business,2.6,5.2,7.2,3,84.7,No,5,2.8,First Class
+10420,Business,2.5,4.4,8.3,4,85.1,Yes,4,2.78,Pass
+10421,Business,3.7,7.0,7.4,0,78.8,No,4,2.91,First Class
+10422,Business,4.9,5.1,6.8,5,82.0,No,5,3.01,First Class
+10423,STEM,2.3,1.3,8.2,1,86.1,No,4,2.66,Pass
+10424,Humanities,3.6,2.8,8.5,0,83.3,No,4,2.99,First Class
+10425,STEM,4.0,4.5,7.5,5,91.0,Yes,5,2.87,First Class
+10426,Humanities,4.3,5.4,8.3,1,91.1,Yes,4,3.26,First Class
+10427,Humanities,3.7,4.7,8.3,3,89.3,Yes,4,3.0,First Class
+10428,Business,3.1,7.0,7.9,1,93.0,Yes,7,3.0,First Class
+10429,STEM,2.5,1.3,7.9,2,84.7,No,3,2.96,First Class
+10430,STEM,3.6,5.1,6.8,4,88.9,No,5,2.72,Pass
+10431,STEM,2.2,1.5,7.7,1,82.3,No,3,2.61,Pass
+10432,Business,0.5,6.2,7.7,3,92.4,No,7,2.28,Pass
+10433,Humanities,4.0,4.6,8.0,1,94.8,Yes,5,2.86,First Class
+10434,STEM,4.6,5.6,5.9,2,87.5,No,4,3.02,First Class
+10435,STEM,0.7,3.2,8.0,1,84.3,No,3,2.84,First Class
+10436,Business,2.3,7.1,7.4,1,90.2,Yes,6,2.81,First Class
+10437,STEM,4.2,6.7,7.1,1,86.5,No,5,3.33,First Class
+10438,Business,6.0,5.9,8.2,1,86.5,No,4,3.52,Distinction
+10439,Business,3.5,4.6,7.9,4,89.7,No,5,2.85,First Class
+10440,STEM,2.6,5.8,8.4,2,85.5,Yes,5,2.7,Pass
+10441,STEM,3.3,3.5,7.7,1,86.7,No,4,3.01,First Class
+10442,Arts,5.1,6.3,7.9,2,84.8,Yes,6,3.23,First Class
+10443,STEM,2.7,7.8,8.3,1,78.4,Yes,5,2.57,Pass
+10444,STEM,2.5,6.7,8.3,3,86.0,No,7,2.45,Pass
+10445,Business,2.9,3.5,7.1,5,89.1,No,3,3.42,First Class
+10446,Arts,2.4,5.5,7.4,2,83.9,No,6,2.64,Pass
+10447,Arts,3.6,2.5,7.7,4,92.1,No,5,2.99,First Class
+10448,Business,5.4,5.8,7.7,2,85.7,No,4,3.34,First Class
+10449,STEM,3.9,5.6,7.9,1,82.4,No,5,2.92,First Class
+10450,STEM,3.2,1.4,7.5,3,85.6,No,4,2.9,First Class
+10451,Business,3.1,2.7,8.0,2,85.4,No,5,3.05,First Class
+10452,Humanities,1.6,4.3,6.4,3,87.0,No,5,2.59,Pass
+10453,Humanities,4.6,4.3,8.6,4,84.4,No,3,2.98,First Class
+10454,Arts,3.4,2.6,7.6,2,91.6,Yes,5,2.97,First Class
+10455,STEM,3.3,5.5,7.5,4,93.8,No,6,2.88,First Class
+10456,Humanities,7.3,5.3,7.1,3,90.6,No,4,3.94,Distinction
+10457,STEM,3.9,4.5,8.4,2,91.6,No,3,3.32,First Class
+10458,Humanities,2.6,3.4,5.9,2,80.9,No,5,2.7,Pass
+10459,STEM,3.0,6.7,7.3,1,89.9,Yes,6,2.65,Pass
+10460,STEM,4.9,7.8,7.0,5,92.0,No,6,3.05,First Class
+10461,STEM,3.6,3.9,7.4,3,89.8,No,5,3.0,First Class
+10462,Humanities,1.8,3.7,9.1,0,84.1,Yes,3,2.71,Pass
+10463,Business,4.6,5.7,6.8,1,75.7,No,3,2.98,First Class
+10464,Humanities,2.7,4.2,8.3,2,82.7,No,4,2.7,Pass
+10465,Arts,5.7,4.5,7.8,0,86.4,No,5,3.26,First Class
+10466,STEM,4.8,6.1,8.2,0,83.8,No,5,3.13,First Class
+10467,STEM,3.0,1.4,7.7,2,86.0,No,2,2.58,Pass
+10468,Business,5.0,7.2,6.7,1,86.4,No,4,3.07,First Class
+10469,STEM,3.6,4.9,8.3,2,83.0,No,4,2.84,First Class
+10470,Arts,4.5,4.1,8.0,1,83.2,No,5,3.24,First Class
+10471,STEM,4.1,4.6,6.5,1,84.0,No,6,2.83,First Class
+10472,Arts,2.5,4.7,7.3,3,89.5,No,6,2.78,Pass
+10473,STEM,2.7,1.7,8.4,2,82.6,No,2,2.87,First Class
+10474,Business,4.7,7.5,7.7,1,85.6,Yes,5,3.35,First Class
+10475,Humanities,3.1,4.9,7.1,1,83.9,No,5,2.99,First Class
+10476,Arts,3.0,5.6,5.5,2,87.0,No,6,2.79,Pass
+10477,STEM,2.4,6.5,7.8,0,86.6,No,6,2.63,Pass
+10478,Humanities,4.0,3.0,7.0,0,74.6,Yes,2,2.86,First Class
+10479,Arts,6.0,5.7,5.9,0,93.3,Yes,5,3.45,First Class
+10480,Humanities,2.2,4.3,5.8,3,90.4,Yes,5,2.69,Pass
+10481,Humanities,3.5,6.3,7.9,3,82.0,Yes,6,2.92,First Class
+10482,Business,5.2,1.0,8.2,3,84.3,No,4,3.31,First Class
+10483,Humanities,3.4,4.6,7.5,3,84.3,Yes,5,2.98,First Class
+10484,Humanities,4.0,3.7,8.7,3,83.8,No,4,3.21,First Class
+10485,Humanities,2.2,5.6,8.0,2,85.6,Yes,5,2.97,First Class
+10486,Arts,4.0,5.6,8.6,2,79.0,Yes,5,2.91,First Class
+10487,STEM,3.3,3.5,6.8,0,81.5,No,5,2.99,First Class
+10488,STEM,4.7,3.5,7.7,2,93.8,Yes,4,3.23,First Class
+10489,Arts,4.9,4.6,6.4,3,84.2,No,5,3.34,First Class
+10490,Business,6.6,3.2,7.5,2,94.9,Yes,4,3.81,Distinction
+10491,Humanities,4.2,6.3,7.2,2,88.5,No,6,3.2,First Class
+10492,Humanities,3.9,4.1,8.1,1,79.4,No,4,2.93,First Class
+10493,STEM,3.7,1.0,8.2,2,89.0,No,3,2.97,First Class
+10494,STEM,3.1,4.1,8.2,3,85.2,Yes,6,2.6,Pass
+10495,Humanities,3.9,2.9,8.4,4,84.9,No,4,3.01,First Class
+10496,STEM,3.1,1.9,9.6,1,86.8,No,2,3.21,First Class
+10497,Humanities,3.7,2.6,7.7,3,88.3,No,5,2.96,First Class
+10498,STEM,5.1,5.0,6.8,2,90.9,No,4,3.45,First Class
+10499,Arts,2.3,7.2,7.5,4,89.5,Yes,5,2.9,First Class
+10500,Arts,4.9,5.4,6.9,2,89.5,No,5,3.16,First Class
+10501,Business,5.1,3.7,8.7,2,82.6,Yes,4,3.38,First Class
+10502,Humanities,3.4,5.6,7.3,2,84.1,Yes,4,2.48,Pass
+10503,STEM,1.0,4.0,7.5,3,94.9,No,4,2.45,Pass
+10504,Business,2.8,3.5,7.5,5,88.2,Yes,4,2.74,Pass
+10505,Business,5.1,2.7,8.3,0,97.5,Yes,3,3.33,First Class
+10506,STEM,3.5,1.6,8.0,0,91.7,Yes,4,3.08,First Class
+10507,Arts,2.3,4.1,7.3,4,85.7,No,5,2.74,Pass
+10508,Business,2.9,5.1,8.8,2,86.7,No,4,2.9,First Class
+10509,Arts,4.5,4.6,7.0,2,87.3,No,4,3.24,First Class
+10510,Business,4.2,4.1,7.7,2,80.0,Yes,3,2.89,First Class
+10511,Humanities,3.2,3.1,8.3,0,85.9,No,5,2.68,Pass
+10512,Humanities,3.1,5.9,6.3,3,90.5,No,6,2.93,First Class
+10513,Arts,3.0,2.4,8.3,3,83.2,No,3,2.79,Pass
+10514,Business,2.4,6.2,6.7,1,86.5,Yes,6,2.45,Pass
+10515,STEM,5.4,3.0,8.4,1,91.9,No,4,3.56,Distinction
+10516,STEM,3.1,3.4,7.2,3,82.1,No,4,3.04,First Class
+10517,STEM,5.0,2.2,8.4,0,86.1,Yes,4,3.47,First Class
+10518,Business,5.3,3.9,8.4,4,84.3,Yes,3,3.32,First Class
+10519,Arts,4.7,6.6,7.9,1,84.3,Yes,5,3.21,First Class
+10520,STEM,3.0,5.7,7.7,2,80.4,No,5,2.94,First Class
+10521,Humanities,4.0,6.6,7.2,4,83.2,Yes,5,2.87,First Class
+10522,STEM,3.5,5.7,7.1,3,91.8,No,6,3.14,First Class
+10523,Arts,2.4,2.8,9.0,2,81.2,Yes,5,2.68,Pass
+10524,Business,3.9,4.2,7.2,3,87.2,No,4,3.19,First Class
+10525,Business,2.1,3.4,7.2,1,82.5,Yes,3,2.74,Pass
+10526,Humanities,4.9,7.2,7.6,1,92.6,No,4,3.53,Distinction
+10527,Humanities,2.9,2.6,7.4,5,90.8,No,4,2.98,First Class
+10528,STEM,3.7,6.4,6.7,3,89.9,Yes,5,2.8,First Class
+10529,STEM,3.8,6.4,6.3,2,87.8,No,6,3.19,First Class
+10530,Business,3.2,8.1,6.8,2,84.9,Yes,6,2.65,Pass
+10531,Business,4.2,4.1,7.6,0,82.3,No,3,3.27,First Class
+10532,Arts,2.9,6.1,7.6,0,93.3,No,3,2.98,First Class
+10533,Arts,4.5,8.9,7.6,2,84.4,Yes,7,3.2,First Class
+10534,Humanities,1.9,3.7,8.2,3,86.9,Yes,4,2.85,First Class
+10535,Business,3.7,2.0,7.9,2,90.6,No,3,3.16,First Class
+10536,Arts,5.8,1.4,7.9,3,86.8,No,2,3.56,Distinction
+10537,Business,2.3,6.1,7.8,0,88.9,No,6,2.79,Pass
+10538,STEM,2.7,1.4,9.0,2,88.3,No,4,2.54,Pass
+10539,Humanities,4.1,4.1,7.8,1,93.9,No,5,3.18,First Class
+10540,STEM,3.7,5.6,7.1,2,84.6,Yes,4,2.8,First Class
+10541,Arts,3.9,5.1,6.8,0,81.6,No,5,2.95,First Class
+10542,Humanities,4.1,5.6,6.4,5,84.9,Yes,4,2.88,First Class
+10543,STEM,4.3,5.2,8.0,1,87.9,No,6,2.88,First Class
+10544,Business,4.8,7.1,7.6,4,88.0,No,6,3.41,First Class
+10545,Humanities,4.0,3.1,8.2,2,85.2,Yes,2,3.28,First Class
+10546,STEM,3.2,3.6,7.7,5,78.2,No,4,2.8,Pass
+10547,STEM,4.3,3.4,8.8,2,89.1,No,4,3.17,First Class
+10548,Business,5.8,6.3,6.9,4,96.8,No,5,3.45,First Class
+10549,Humanities,3.3,6.4,8.0,0,87.9,Yes,5,3.01,First Class
+10550,Business,2.3,5.6,7.5,3,87.2,Yes,4,2.68,Pass
+10551,Humanities,4.8,6.9,6.8,4,90.1,No,6,3.32,First Class
+10552,Business,3.4,2.7,8.3,0,87.6,No,3,2.96,First Class
+10553,Humanities,0.9,7.8,7.6,0,86.8,No,4,2.45,Pass
+10554,Humanities,4.5,7.5,7.4,2,89.0,Yes,5,3.13,First Class
+10555,Business,2.9,6.1,7.5,4,84.2,No,6,2.64,Pass
+10556,Humanities,3.4,8.0,7.1,2,82.9,No,6,2.88,First Class
+10557,STEM,3.9,1.8,9.7,2,85.7,No,5,2.92,First Class
+10558,STEM,3.7,3.9,8.6,0,87.7,No,4,3.08,First Class
+10559,Business,4.4,3.5,8.3,0,86.0,No,4,3.29,First Class
+10560,Humanities,3.0,6.1,7.5,3,86.8,No,5,2.73,Pass
+10561,Business,4.1,2.9,8.6,0,88.7,No,4,3.11,First Class
+10562,STEM,3.2,6.2,7.8,2,89.2,No,5,2.99,First Class
+10563,STEM,4.4,7.3,7.2,4,92.4,No,5,3.09,First Class
+10564,STEM,4.2,6.1,7.2,1,87.4,No,6,3.11,First Class
+10565,STEM,2.4,5.3,7.5,3,79.6,No,4,2.75,Pass
+10566,Humanities,4.8,3.0,5.6,0,86.4,Yes,3,3.38,First Class
+10567,STEM,2.9,3.3,8.0,2,85.6,Yes,3,2.8,Pass
+10568,Humanities,4.5,7.0,6.9,1,80.0,Yes,8,2.75,Pass
+10569,Arts,3.9,6.2,8.5,3,92.3,Yes,5,3.03,First Class
+10570,STEM,5.7,4.7,7.5,1,89.4,Yes,5,3.23,First Class
+10571,Humanities,3.2,4.0,6.9,2,87.4,Yes,3,3.04,First Class
+10572,Business,3.1,1.2,8.1,2,91.2,No,4,2.8,First Class
+10573,STEM,3.5,2.9,7.2,1,83.7,No,4,3.28,First Class
+10574,Humanities,3.1,8.2,7.4,3,88.1,Yes,6,3.03,First Class
+10575,Business,4.5,2.5,8.1,1,86.9,Yes,3,3.2,First Class
+10576,Arts,1.6,5.1,8.3,3,83.1,No,5,2.67,Pass
+10577,STEM,2.2,6.6,6.8,1,81.6,No,5,2.37,Pass
+10578,Arts,2.2,2.5,8.0,3,91.3,No,3,3.23,First Class
+10579,Humanities,4.6,5.1,6.5,0,86.1,No,6,3.0,First Class
+10580,STEM,5.6,6.5,7.7,2,91.5,No,4,3.4,First Class
+10581,Humanities,3.4,4.8,8.0,1,78.5,No,5,2.5,Pass
+10582,Arts,3.3,10.0,7.2,3,90.7,No,8,2.93,First Class
+10583,Humanities,3.6,1.8,8.1,1,90.5,No,2,2.94,First Class
+10584,STEM,4.9,6.7,7.5,4,88.3,No,5,3.24,First Class
+10585,Humanities,2.4,4.5,8.8,4,84.0,No,4,2.65,Pass
+10586,STEM,3.8,6.2,7.2,1,88.1,No,6,2.82,First Class
+10587,STEM,4.7,5.6,7.5,2,96.8,Yes,5,3.18,First Class
+10588,STEM,4.1,3.5,7.0,0,79.9,No,5,2.98,First Class
+10589,STEM,3.7,5.2,6.9,2,89.6,No,7,2.75,Pass
+10590,STEM,4.7,1.5,8.1,3,84.0,No,3,3.09,First Class
+10591,STEM,0.5,5.9,8.4,3,82.5,No,3,2.5,Pass
+10592,Humanities,4.3,5.3,7.3,2,86.2,No,6,3.43,First Class
+10593,STEM,2.7,5.9,7.3,1,83.5,No,7,2.74,Pass
+10594,STEM,1.3,6.7,7.1,2,83.5,No,6,2.31,Pass
+10595,Business,4.1,5.5,7.1,0,82.4,Yes,4,2.96,First Class
+10596,Humanities,5.1,5.1,7.7,3,92.3,No,5,3.33,First Class
+10597,Business,3.3,3.2,6.8,2,78.8,Yes,3,2.81,First Class
+10598,STEM,4.6,3.5,8.6,3,89.7,Yes,4,3.34,First Class
+10599,STEM,5.4,6.9,6.7,1,87.2,No,4,3.34,First Class
+10600,STEM,5.1,7.4,7.6,1,83.4,Yes,5,3.29,First Class
+10601,STEM,5.5,4.4,6.7,1,89.4,No,4,3.33,First Class
+10602,STEM,4.4,4.9,8.0,0,81.0,Yes,5,3.22,First Class
+10603,STEM,3.6,3.2,8.3,1,86.5,Yes,3,2.98,First Class
+10604,STEM,1.6,6.9,7.7,3,78.2,No,6,2.29,Pass
+10605,STEM,3.2,6.0,6.7,4,87.7,No,5,3.2,First Class
+10606,Humanities,2.5,8.3,7.3,2,81.3,No,5,2.39,Pass
+10607,STEM,6.1,3.2,6.9,2,87.5,No,5,3.31,First Class
+10608,STEM,3.3,4.1,7.5,0,87.1,No,4,2.83,First Class
+10609,Humanities,3.6,5.2,8.3,4,83.3,No,4,3.34,First Class
+10610,Business,4.2,6.0,8.0,0,86.8,No,7,3.23,First Class
+10611,STEM,3.6,4.4,7.7,4,80.2,No,5,3.07,First Class
+10612,Business,5.5,3.2,7.1,2,91.2,No,4,3.35,First Class
+10613,Humanities,2.8,6.4,7.9,1,92.4,Yes,7,3.18,First Class
+10614,STEM,3.7,6.1,7.4,4,97.6,No,7,3.11,First Class
+10615,Business,2.6,3.2,6.3,0,85.5,No,4,2.93,First Class
+10616,Arts,1.9,7.2,7.9,2,87.5,No,6,2.65,Pass
+10617,STEM,2.8,6.9,7.3,2,78.2,No,5,2.68,Pass
+10618,STEM,3.5,5.0,8.4,1,92.2,No,4,2.99,First Class
+10619,Business,3.0,4.9,6.8,2,88.7,No,5,2.85,First Class
+10620,Business,2.7,5.8,5.3,3,83.3,No,6,2.78,Pass
+10621,STEM,1.8,3.2,8.1,3,89.1,Yes,4,2.75,Pass
+10622,STEM,3.4,4.9,7.8,0,85.1,Yes,5,2.88,First Class
+10623,STEM,1.7,1.0,7.1,4,82.2,No,4,2.82,First Class
+10624,Humanities,4.4,6.4,6.6,1,89.2,No,4,2.71,Pass
+10625,Humanities,3.6,2.0,10.0,1,82.1,Yes,2,3.08,First Class
+10626,STEM,1.8,7.5,7.1,1,88.2,Yes,5,2.73,Pass
+10627,Humanities,3.1,4.2,8.2,0,81.5,Yes,4,3.0,First Class
+10628,Business,2.6,4.4,7.3,0,80.9,No,6,2.65,Pass
+10629,STEM,3.9,3.7,6.3,5,83.0,No,3,3.04,First Class
+10630,STEM,5.1,4.3,7.5,1,91.2,No,4,3.47,First Class
+10631,Business,1.2,7.4,7.1,0,81.0,Yes,7,2.59,Pass
+10632,Business,3.6,1.0,7.9,0,81.0,No,3,2.92,First Class
+10633,Humanities,3.3,7.1,7.2,3,83.5,Yes,6,2.84,First Class
+10634,Humanities,4.3,5.4,7.7,4,87.0,Yes,5,3.34,First Class
+10635,STEM,3.8,2.6,7.8,1,81.8,No,4,2.63,Pass
+10636,Humanities,2.6,2.9,7.1,0,80.5,No,4,2.62,Pass
+10637,Humanities,3.1,7.8,7.5,1,94.2,Yes,7,3.13,First Class
+10638,STEM,2.5,3.1,6.5,0,81.6,Yes,3,2.94,First Class
+10639,STEM,4.8,2.7,6.4,0,86.5,Yes,4,3.29,First Class
+10640,STEM,3.5,6.8,7.8,2,84.8,No,6,2.81,First Class
+10641,STEM,5.8,5.4,7.8,1,87.3,Yes,5,3.2,First Class
+10642,STEM,3.4,3.1,7.8,2,88.6,Yes,5,2.84,First Class
+10643,STEM,2.6,5.2,6.6,1,89.0,Yes,5,3.06,First Class
+10644,STEM,1.7,3.0,7.5,4,82.8,No,5,2.43,Pass
+10645,STEM,1.3,6.8,7.2,4,78.7,No,5,2.44,Pass
+10646,Business,1.6,6.7,6.3,2,89.0,No,7,2.43,Pass
+10647,Humanities,3.8,5.8,6.9,2,86.2,No,6,3.07,First Class
+10648,Business,4.1,5.5,7.9,2,93.9,No,4,3.11,First Class
+10649,Business,1.6,8.0,8.2,2,74.9,No,6,2.36,Pass
+10650,Humanities,4.6,4.8,7.3,3,88.3,Yes,5,2.91,First Class
+10651,STEM,2.9,2.7,8.5,2,93.2,Yes,4,2.72,Pass
+10652,Humanities,3.7,5.6,6.1,4,85.0,No,5,2.93,First Class
+10653,Humanities,5.4,8.6,7.4,4,87.6,Yes,6,3.06,First Class
+10654,Business,4.6,3.0,7.3,1,88.7,No,5,3.45,First Class
+10655,Humanities,3.2,4.1,7.9,2,83.6,No,4,2.55,Pass
+10656,STEM,2.4,5.5,7.4,0,83.7,No,6,2.54,Pass
+10657,STEM,0.9,4.7,8.7,1,81.8,Yes,4,2.43,Pass
+10658,STEM,2.6,3.0,7.3,2,82.7,No,6,2.63,Pass
+10659,Humanities,3.2,6.8,7.8,1,90.8,No,5,2.79,Pass
+10660,Humanities,2.3,9.0,6.8,4,86.6,Yes,6,2.54,Pass
+10661,STEM,3.3,5.2,7.4,1,87.0,No,6,2.7,Pass
+10662,Arts,3.6,3.2,7.7,2,89.5,Yes,4,3.01,First Class
+10663,Humanities,3.2,2.0,7.4,2,84.8,Yes,5,3.14,First Class
+10664,STEM,2.7,5.3,7.6,3,82.2,No,6,2.7,Pass
+10665,STEM,3.7,6.8,7.3,2,84.0,Yes,5,3.09,First Class
+10666,STEM,4.0,5.7,7.6,4,86.8,Yes,3,3.18,First Class
+10667,STEM,2.2,4.8,7.7,2,80.4,Yes,5,2.78,Pass
+10668,STEM,5.2,3.7,8.2,2,86.2,No,4,2.84,First Class
+10669,STEM,3.4,2.8,8.6,0,84.0,No,5,2.83,First Class
+10670,STEM,3.5,6.3,6.6,2,94.7,Yes,7,3.17,First Class
+10671,STEM,4.3,6.4,7.9,3,76.1,No,5,2.86,First Class
+10672,Business,3.8,2.0,7.2,2,85.8,Yes,4,3.25,First Class
+10673,STEM,4.6,7.7,7.5,3,94.5,No,7,3.41,First Class
+10674,Humanities,3.8,5.8,7.9,2,87.1,No,6,2.89,First Class
+10675,Humanities,2.8,7.3,5.9,0,88.3,No,7,2.68,Pass
+10676,Arts,3.9,2.4,8.0,0,87.1,No,2,3.0,First Class
+10677,STEM,2.1,2.3,7.7,1,81.9,No,3,2.58,Pass
+10678,STEM,3.6,4.5,7.1,3,77.4,Yes,4,2.69,Pass
+10679,Arts,3.5,5.7,8.4,3,87.0,No,5,3.01,First Class
+10680,Business,3.3,8.0,6.7,1,82.8,Yes,7,2.52,Pass
+10681,Business,3.3,6.1,6.9,2,82.8,No,6,2.91,First Class
+10682,STEM,1.2,4.4,7.8,2,81.5,Yes,6,2.52,Pass
+10683,STEM,2.8,3.0,8.4,2,92.4,No,4,2.69,Pass
+10684,Business,3.6,7.0,7.2,1,96.0,Yes,4,3.35,First Class
+10685,Arts,3.7,3.1,8.7,0,87.3,Yes,1,3.21,First Class
+10686,Humanities,2.3,7.7,7.6,1,82.9,No,6,2.72,Pass
+10687,Humanities,5.0,4.3,6.1,0,83.3,No,5,3.05,First Class
+10688,STEM,2.5,7.7,6.9,1,86.8,No,5,2.84,First Class
+10689,Business,4.7,6.0,7.0,0,94.7,No,4,3.48,First Class
+10690,STEM,4.0,4.6,8.0,2,85.8,No,4,3.05,First Class
+10691,STEM,2.7,3.9,5.9,1,75.8,Yes,5,2.94,First Class
+10692,Humanities,5.6,4.2,9.4,5,91.4,Yes,5,3.41,First Class
+10693,Humanities,2.1,5.6,7.9,1,88.4,Yes,5,2.87,First Class
+10694,STEM,4.6,4.9,7.6,1,81.2,No,6,3.04,First Class
+10695,STEM,4.7,3.7,8.5,2,88.3,Yes,3,3.34,First Class
+10696,Humanities,2.7,4.5,9.3,0,87.0,Yes,5,2.54,Pass
+10697,STEM,5.2,4.9,8.1,3,87.9,Yes,5,3.32,First Class
+10698,Humanities,3.2,1.0,8.9,0,82.7,Yes,3,2.77,Pass
+10699,STEM,3.8,5.6,7.6,4,90.7,No,5,2.94,First Class
+10700,Humanities,3.8,3.0,7.8,4,85.0,Yes,5,3.22,First Class
+10701,Humanities,3.3,2.7,7.6,2,80.1,No,4,2.81,First Class
+10702,STEM,4.5,1.8,7.4,2,79.2,No,3,2.93,First Class
+10703,STEM,4.5,1.6,7.6,3,92.4,No,3,3.2,First Class
+10704,STEM,1.4,2.4,7.1,2,86.1,Yes,4,2.41,Pass
+10705,STEM,5.1,3.5,7.7,2,88.4,Yes,5,3.47,First Class
+10706,Arts,1.5,8.3,6.0,0,82.0,Yes,5,2.38,Pass
+10707,STEM,4.7,3.9,7.8,0,85.6,No,4,3.25,First Class
+10708,Business,4.9,5.1,7.5,2,83.5,Yes,5,3.32,First Class
+10709,STEM,2.2,5.5,7.7,2,82.9,No,5,2.57,Pass
+10710,Business,3.0,5.0,7.2,4,77.1,No,6,2.73,Pass
+10711,Business,2.2,4.7,9.8,0,81.7,No,5,2.47,Pass
+10712,Humanities,3.2,2.6,8.9,3,84.6,No,3,3.28,First Class
+10713,Humanities,3.1,7.4,6.4,1,88.2,No,6,2.98,First Class
+10714,Humanities,4.4,8.1,7.2,2,87.2,No,6,3.02,First Class
+10715,STEM,5.1,1.8,7.6,1,91.3,Yes,4,3.21,First Class
+10716,Arts,5.2,3.0,7.1,2,93.6,No,2,3.43,First Class
+10717,Business,2.8,4.3,6.8,1,89.6,No,4,2.83,First Class
+10718,Arts,3.2,3.1,8.2,2,87.8,No,2,3.3,First Class
+10719,STEM,1.5,5.7,7.1,3,83.8,Yes,6,2.28,Pass
+10720,Business,2.5,3.5,8.5,2,81.1,No,4,2.74,Pass
+10721,Arts,4.7,8.7,7.7,2,90.5,Yes,6,3.15,First Class
+10722,STEM,5.4,6.9,8.1,3,95.2,Yes,6,3.34,First Class
+10723,STEM,2.0,5.2,7.0,3,85.8,Yes,5,2.62,Pass
+10724,Business,2.8,6.6,7.7,2,93.0,Yes,4,2.91,First Class
+10725,Humanities,3.5,6.8,7.8,1,80.1,No,5,2.94,First Class
+10726,Business,3.8,3.8,7.4,4,82.0,No,4,3.05,First Class
+10727,STEM,2.5,3.3,7.3,2,88.5,Yes,2,2.95,First Class
+10728,Business,4.0,4.9,8.7,1,87.9,No,4,2.64,Pass
+10729,STEM,2.9,6.4,7.6,1,90.8,No,5,2.93,First Class
+10730,STEM,3.5,5.1,8.0,3,86.1,No,5,2.69,Pass
+10731,STEM,4.2,2.0,7.4,0,83.5,No,2,3.21,First Class
+10732,Business,3.5,3.4,7.0,5,85.4,No,5,3.12,First Class
+10733,Business,3.0,4.7,7.3,0,79.4,Yes,5,2.6,Pass
+10734,Humanities,3.4,4.7,7.5,3,81.5,No,5,2.8,First Class
+10735,STEM,3.4,8.4,6.3,2,90.0,No,7,2.8,Pass
+10736,Business,3.1,2.3,8.0,2,89.2,No,3,3.16,First Class
+10737,STEM,3.2,5.7,6.3,4,87.3,No,6,2.86,First Class
+10738,Business,5.4,7.5,6.3,2,81.6,No,6,3.43,First Class
+10739,Humanities,4.2,8.9,7.4,2,85.6,Yes,5,3.08,First Class
+10740,STEM,3.1,4.1,8.2,0,80.9,Yes,5,2.83,First Class
+10741,Humanities,4.3,5.7,7.2,0,91.9,Yes,7,3.1,First Class
+10742,STEM,3.1,5.8,6.8,1,83.4,No,6,2.89,First Class
+10743,Business,4.9,5.2,6.8,3,83.5,No,6,2.84,First Class
+10744,Humanities,3.9,4.6,7.3,0,86.9,No,4,3.06,First Class
+10745,STEM,3.4,5.6,7.9,0,83.5,No,3,2.92,First Class
+10746,Business,4.0,1.0,8.8,2,92.8,No,4,3.26,First Class
+10747,STEM,1.6,6.0,7.2,2,81.0,No,7,2.38,Pass
+10748,Humanities,2.1,5.0,6.8,3,79.0,No,7,2.36,Pass
+10749,Arts,2.1,4.4,7.9,1,75.9,Yes,4,2.55,Pass
+10750,Humanities,3.7,8.5,6.5,0,86.3,No,5,2.78,Pass
+10751,STEM,5.6,3.6,7.3,4,86.4,No,3,3.09,First Class
+10752,Arts,6.2,4.1,8.5,1,83.7,Yes,2,3.58,Distinction
+10753,Humanities,4.3,8.4,7.6,4,91.9,Yes,6,3.19,First Class
+10754,STEM,4.1,3.3,7.9,4,89.6,No,6,3.13,First Class
+10755,STEM,1.3,3.8,7.0,3,83.5,Yes,4,2.72,Pass
+10756,Business,2.8,4.5,7.8,1,90.9,No,5,2.79,Pass
+10757,Humanities,2.6,6.3,8.2,3,87.7,Yes,6,2.5,Pass
+10758,Humanities,2.8,5.2,7.3,3,82.0,No,4,2.74,Pass
+10759,Business,3.3,2.5,8.9,2,81.8,No,5,2.75,Pass
+10760,Business,2.9,3.8,8.7,1,88.8,No,6,2.7,Pass
+10761,STEM,1.1,3.7,9.1,1,84.9,No,4,2.52,Pass
+10762,STEM,4.4,4.7,7.8,0,88.0,No,4,3.06,First Class
+10763,STEM,2.2,5.6,8.0,2,81.3,No,6,2.32,Pass
+10764,Business,3.8,5.6,8.5,2,89.0,No,4,2.98,First Class
+10765,STEM,6.0,1.6,8.3,2,86.2,No,2,3.32,First Class
+10766,Humanities,2.4,6.7,7.0,2,84.5,Yes,7,2.66,Pass
+10767,Business,0.5,5.3,7.4,2,88.4,No,6,2.27,Pass
+10768,Business,3.2,7.3,7.4,2,83.1,No,6,2.95,First Class
+10769,STEM,4.8,5.6,6.5,4,81.5,Yes,4,3.37,First Class
+10770,Business,5.9,6.8,7.1,1,84.8,Yes,4,3.45,First Class
+10771,STEM,2.0,5.6,8.3,2,88.4,Yes,5,2.46,Pass
+10772,Business,4.1,7.2,5.7,0,87.9,No,6,3.25,First Class
+10773,STEM,2.9,5.7,8.6,2,85.0,No,4,3.07,First Class
+10774,STEM,3.4,4.6,8.4,3,84.0,Yes,5,2.86,First Class
+10775,Business,6.7,8.9,6.5,4,91.9,No,7,3.69,Distinction
+10776,STEM,1.7,6.4,7.8,1,80.6,No,7,2.37,Pass
+10777,STEM,3.8,5.8,7.4,5,87.8,Yes,4,2.76,Pass
+10778,Business,4.1,2.5,8.8,0,83.9,No,3,2.96,First Class
+10779,Business,4.8,2.5,8.6,2,84.2,No,4,3.42,First Class
+10780,Humanities,3.6,5.3,6.5,0,83.8,No,6,2.66,Pass
+10781,Business,3.9,5.1,8.0,4,85.1,Yes,6,2.93,First Class
+10782,Humanities,3.0,3.7,7.7,2,85.4,Yes,5,2.85,First Class
+10783,STEM,3.8,5.1,7.6,3,87.5,Yes,7,2.86,First Class
+10784,STEM,3.1,7.7,6.7,3,71.0,No,7,2.49,Pass
+10785,STEM,4.2,6.1,8.6,1,83.9,No,6,3.0,First Class
+10786,Arts,3.1,2.7,8.7,0,84.1,No,3,2.8,First Class
+10787,Humanities,4.0,4.6,7.1,4,92.8,Yes,5,2.9,First Class
+10788,Humanities,3.5,3.4,6.9,1,81.8,Yes,5,2.88,First Class
+10789,Humanities,4.9,4.1,7.4,0,88.5,No,6,3.32,First Class
+10790,Arts,3.4,4.1,8.0,2,92.1,No,5,3.13,First Class
+10791,STEM,1.4,3.9,8.0,2,78.4,No,4,2.34,Pass
+10792,Humanities,5.0,2.5,8.7,0,89.6,No,5,3.07,First Class
+10793,Humanities,2.4,4.6,8.2,1,81.7,Yes,2,2.73,Pass
+10794,Humanities,2.7,3.8,8.5,0,83.2,Yes,3,3.07,First Class
+10795,STEM,2.8,1.0,8.4,2,82.1,Yes,4,2.89,First Class
+10796,Business,5.1,8.5,6.0,4,85.3,Yes,7,3.25,First Class
+10797,Arts,0.9,6.8,7.3,5,94.0,Yes,6,2.67,Pass
+10798,Humanities,7.3,4.1,8.3,2,94.1,Yes,4,3.81,Distinction
+10799,Business,4.8,4.8,7.5,1,92.1,Yes,5,3.25,First Class
+10800,Arts,3.8,2.7,8.3,4,88.5,Yes,3,3.19,First Class
+10801,Business,3.4,7.9,6.9,2,79.7,No,7,2.67,Pass
+10802,STEM,3.8,8.2,6.4,1,88.2,Yes,7,2.71,Pass
+10803,Humanities,4.1,5.1,7.4,4,91.2,No,6,3.18,First Class
+10804,Humanities,4.3,6.6,7.5,3,83.7,No,7,3.11,First Class
+10805,Humanities,4.2,5.1,7.1,3,90.9,No,5,2.94,First Class
+10806,Business,3.6,2.4,7.8,3,89.1,No,4,3.15,First Class
+10807,Arts,3.3,4.1,7.1,1,93.3,Yes,3,3.32,First Class
+10808,Arts,3.3,5.0,8.4,1,84.3,No,4,2.9,First Class
+10809,Humanities,3.3,4.0,7.5,3,81.5,No,4,2.72,Pass
+10810,STEM,4.9,4.4,8.6,1,86.4,No,5,3.18,First Class
+10811,Arts,4.2,4.6,8.7,2,92.8,Yes,4,3.12,First Class
+10812,Business,0.5,4.7,7.7,3,75.3,Yes,5,2.11,Pass
+10813,STEM,4.3,4.9,6.8,3,78.9,Yes,5,3.02,First Class
+10814,Arts,3.7,2.9,6.4,2,86.8,No,4,2.77,Pass
+10815,Business,3.5,3.5,6.8,3,84.4,No,5,2.69,Pass
+10816,Humanities,3.0,2.5,7.0,3,85.7,Yes,3,2.89,First Class
+10817,Humanities,4.8,6.6,8.2,3,91.6,No,5,3.25,First Class
+10818,STEM,4.6,1.0,8.2,1,85.4,No,1,3.32,First Class
+10819,STEM,2.6,6.9,7.6,1,77.6,No,5,2.9,First Class
+10820,STEM,4.0,7.3,5.7,1,95.0,No,6,3.13,First Class
+10821,Business,2.3,4.3,6.9,0,80.8,No,4,2.76,Pass
+10822,STEM,1.8,1.0,8.9,1,80.0,Yes,3,2.46,Pass
+10823,STEM,2.7,4.1,7.9,1,89.7,No,5,2.96,First Class
+10824,STEM,4.5,4.7,7.5,2,85.9,Yes,5,3.03,First Class
+10825,Humanities,4.6,3.0,8.2,4,87.3,No,5,3.17,First Class
+10826,Arts,4.1,3.9,8.9,0,88.9,No,4,3.08,First Class
+10827,STEM,4.4,7.6,7.0,3,91.6,No,6,3.29,First Class
+10828,STEM,4.1,6.0,7.4,3,85.6,No,5,2.84,First Class
+10829,Business,2.7,3.1,8.0,0,91.4,Yes,4,2.55,Pass
+10830,Humanities,4.0,1.9,9.7,4,78.3,Yes,3,2.93,First Class
+10831,STEM,4.5,4.2,6.2,2,90.4,No,6,3.18,First Class
+10832,Humanities,4.4,4.4,8.1,2,83.9,Yes,6,3.05,First Class
+10833,STEM,4.9,5.7,7.3,3,93.4,No,5,3.49,First Class
+10834,STEM,4.3,3.8,8.1,1,87.8,Yes,4,3.21,First Class
+10835,Humanities,3.9,5.7,7.0,3,84.0,Yes,6,2.85,First Class
+10836,Humanities,4.8,8.3,7.0,0,90.4,Yes,7,2.78,Pass
+10837,Arts,3.5,6.3,7.9,3,89.7,No,6,2.89,First Class
+10838,STEM,2.4,4.7,9.8,2,87.5,No,4,2.95,First Class
+10839,Humanities,3.3,4.5,8.2,2,81.8,Yes,3,2.84,First Class
+10840,Humanities,2.6,4.2,7.2,1,83.2,Yes,4,2.78,Pass
+10841,STEM,2.7,6.9,7.0,3,85.2,No,6,2.79,Pass
+10842,Business,3.3,3.7,7.5,3,85.8,Yes,5,2.75,Pass
+10843,STEM,2.5,4.9,6.4,2,88.1,No,4,2.92,First Class
+10844,Arts,3.1,4.9,7.4,2,77.7,No,5,2.98,First Class
+10845,STEM,1.2,3.9,8.4,2,84.8,No,5,2.48,Pass
+10846,Humanities,3.8,2.3,7.1,4,85.3,No,3,2.88,First Class
+10847,STEM,3.5,5.4,8.3,2,82.8,No,6,2.83,First Class
+10848,Arts,2.5,4.7,8.0,3,82.1,No,4,2.39,Pass
+10849,Humanities,4.3,5.7,6.9,3,86.3,No,6,3.06,First Class
+10850,Humanities,4.6,3.8,7.6,2,73.1,No,4,3.05,First Class
+10851,STEM,1.6,7.0,8.5,1,81.1,Yes,4,2.78,Pass
+10852,Business,2.6,3.2,8.4,2,81.6,No,3,2.73,Pass
+10853,STEM,2.6,7.9,7.2,3,87.2,Yes,6,2.8,Pass
+10854,Business,2.4,1.7,8.0,1,81.6,No,3,2.61,Pass
+10855,STEM,4.5,5.6,7.5,2,86.5,No,5,3.06,First Class
+10856,STEM,3.3,5.7,7.1,3,92.1,Yes,5,2.72,Pass
+10857,STEM,3.2,3.4,6.4,2,89.8,Yes,4,2.92,First Class
+10858,Humanities,1.1,5.6,9.0,2,86.9,No,4,2.48,Pass
+10859,Humanities,4.3,7.1,7.3,1,85.1,No,4,3.13,First Class
+10860,STEM,2.0,1.0,8.5,0,86.6,No,3,2.64,Pass
+10861,Business,3.6,5.7,7.4,3,85.4,No,5,2.94,First Class
+10862,Humanities,3.8,1.0,7.6,0,85.8,Yes,5,2.94,First Class
+10863,Humanities,5.1,3.1,7.7,1,89.8,No,3,3.3,First Class
+10864,Humanities,1.9,7.7,6.1,4,81.9,No,4,2.61,Pass
+10865,Humanities,0.5,3.8,9.5,1,88.6,No,4,2.45,Pass
+10866,Humanities,3.7,2.7,7.0,5,85.8,Yes,4,3.1,First Class
+10867,STEM,5.7,4.4,6.8,5,91.3,No,4,3.42,First Class
+10868,STEM,5.0,8.5,6.7,1,93.8,Yes,5,3.26,First Class
+10869,Business,3.8,1.5,9.0,0,90.6,Yes,4,3.03,First Class
+10870,Arts,2.9,2.9,7.9,3,79.9,No,5,2.61,Pass
+10871,STEM,4.5,7.5,6.3,2,89.1,Yes,4,3.14,First Class
+10872,STEM,2.3,8.1,8.0,0,88.2,Yes,5,3.03,First Class
+10873,Humanities,4.1,4.6,8.1,3,90.5,No,6,2.91,First Class
+10874,Humanities,4.1,2.6,8.3,0,82.5,No,3,3.01,First Class
+10875,STEM,4.8,8.6,7.5,4,85.1,No,6,3.05,First Class
+10876,STEM,6.8,7.7,8.7,0,94.2,No,5,3.59,Distinction
+10877,Business,4.0,6.0,8.9,0,83.7,No,4,2.98,First Class
+10878,Business,2.9,3.3,7.4,1,84.3,Yes,2,2.93,First Class
+10879,STEM,3.5,4.7,8.8,5,92.5,No,5,2.74,Pass
+10880,STEM,1.4,4.5,8.0,3,83.5,No,3,2.75,Pass
+10881,STEM,2.7,5.4,7.9,3,82.3,No,5,2.81,First Class
+10882,Business,3.0,7.4,6.1,2,82.1,Yes,7,2.51,Pass
+10883,STEM,2.9,6.4,7.3,1,86.8,Yes,4,2.52,Pass
+10884,STEM,3.7,2.9,7.3,1,81.1,No,3,2.81,First Class
+10885,Business,2.5,7.3,7.9,2,84.0,No,7,2.61,Pass
+10886,STEM,4.8,5.4,8.2,2,89.1,No,5,3.59,Distinction
+10887,Business,3.5,6.0,6.0,2,91.4,No,5,3.08,First Class
+10888,STEM,3.5,7.4,7.2,1,88.9,Yes,7,2.61,Pass
+10889,STEM,3.1,2.8,8.7,4,82.9,No,5,2.71,Pass
+10890,STEM,3.7,4.7,7.5,1,91.1,No,5,3.03,First Class
+10891,Business,4.5,3.8,8.2,5,86.2,No,3,3.21,First Class
+10892,Business,2.5,2.0,8.3,0,80.0,Yes,3,2.53,Pass
+10893,Business,2.7,5.4,7.8,2,84.6,No,5,2.73,Pass
+10894,STEM,3.1,9.3,6.8,1,91.5,No,7,2.77,Pass
+10895,Business,1.9,1.5,7.3,2,84.9,Yes,4,2.47,Pass
+10896,STEM,2.5,4.7,6.9,2,85.1,No,3,2.84,First Class
+10897,STEM,2.9,6.0,8.0,2,92.1,Yes,3,3.08,First Class
+10898,Business,4.5,5.0,7.5,2,81.7,No,5,3.17,First Class
+10899,STEM,3.8,4.6,7.5,3,81.4,No,4,3.03,First Class
+10900,STEM,3.7,2.5,7.6,3,80.0,Yes,3,2.87,First Class
+10901,STEM,4.5,5.2,7.3,3,88.9,Yes,3,3.33,First Class
+10902,STEM,3.3,3.4,8.6,1,86.7,No,4,2.99,First Class
+10903,STEM,4.0,1.0,7.9,2,92.9,No,3,3.21,First Class
+10904,Humanities,3.4,7.0,6.3,2,87.0,No,7,2.76,Pass
+10905,Humanities,3.8,6.5,7.9,2,85.0,Yes,5,2.87,First Class
+10906,Business,2.8,4.9,7.5,2,85.4,No,5,2.81,First Class
+10907,Business,0.6,5.2,7.7,1,83.2,Yes,6,2.68,Pass
+10908,STEM,3.3,6.7,8.4,0,79.3,No,4,2.88,First Class
+10909,STEM,5.2,5.2,7.4,1,99.1,No,5,3.32,First Class
+10910,STEM,4.6,6.4,7.5,0,89.6,No,4,3.1,First Class
+10911,Humanities,4.7,4.3,6.8,3,88.4,No,4,3.14,First Class
+10912,STEM,5.0,7.2,7.0,3,90.4,Yes,5,3.6,Distinction
+10913,Humanities,3.6,5.4,7.9,5,89.2,Yes,6,2.9,First Class
+10914,Humanities,3.7,5.1,6.5,3,85.9,No,5,3.1,First Class
+10915,Humanities,2.8,2.5,8.1,0,82.8,No,4,2.74,Pass
+10916,Humanities,3.1,5.3,7.6,4,88.1,No,4,2.97,First Class
+10917,STEM,4.2,3.3,7.8,4,88.6,No,4,3.26,First Class
+10918,Arts,4.9,3.7,8.4,2,84.7,No,3,3.15,First Class
+10919,Business,3.3,3.3,8.1,2,91.7,No,4,2.91,First Class
+10920,STEM,3.0,2.9,9.0,5,86.7,No,2,3.18,First Class
+10921,Business,3.5,8.6,6.3,2,89.1,Yes,8,3.0,First Class
+10922,Humanities,4.2,7.2,7.3,4,92.6,Yes,4,3.31,First Class
+10923,Business,1.8,8.3,7.2,0,84.2,No,5,2.69,Pass
+10924,Business,0.7,2.6,7.3,1,84.2,No,6,2.44,Pass
+10925,Humanities,2.8,4.9,8.3,2,88.6,No,4,3.18,First Class
+10926,STEM,2.0,2.5,9.7,2,81.5,Yes,2,2.72,Pass
+10927,STEM,2.9,3.5,7.8,3,85.7,No,4,2.92,First Class
+10928,Humanities,3.3,3.1,8.2,5,86.5,Yes,3,2.75,Pass
+10929,Humanities,3.0,7.0,7.4,2,81.7,No,5,2.64,Pass
+10930,STEM,5.2,4.1,7.1,0,97.6,Yes,3,3.29,First Class
+10931,STEM,3.9,6.7,6.0,3,81.0,Yes,9,2.96,First Class
+10932,Business,3.9,5.9,6.9,2,81.4,Yes,5,2.53,Pass
+10933,Arts,4.2,8.9,6.0,1,92.4,Yes,5,3.09,First Class
+10934,Humanities,2.1,2.1,9.3,2,87.4,No,5,2.26,Pass
+10935,STEM,4.7,7.1,7.1,3,83.6,Yes,6,2.93,First Class
+10936,STEM,3.4,6.9,7.1,3,88.5,Yes,5,2.87,First Class
+10937,STEM,4.3,3.0,8.4,2,93.0,No,3,3.47,First Class
+10938,Arts,2.2,6.6,6.6,1,84.5,No,6,2.67,Pass
+10939,STEM,1.6,5.4,7.1,5,94.4,Yes,5,2.59,Pass
+10940,Humanities,4.5,4.4,7.7,3,80.5,Yes,3,3.27,First Class
+10941,STEM,4.0,3.3,8.5,2,89.5,No,6,3.03,First Class
+10942,Humanities,2.4,3.5,8.2,1,89.6,No,4,2.84,First Class
+10943,Business,2.5,8.5,7.3,3,88.5,No,8,2.48,Pass
+10944,Business,4.9,4.8,7.6,1,87.0,No,6,2.99,First Class
+10945,STEM,2.1,6.2,7.7,1,83.3,Yes,4,2.53,Pass
+10946,STEM,5.5,3.4,7.9,2,90.3,Yes,5,3.35,First Class
+10947,STEM,2.4,3.4,7.1,1,88.2,No,4,2.83,First Class
+10948,Arts,4.3,6.7,7.3,2,89.5,No,4,3.4,First Class
+10949,Business,3.1,2.4,7.2,0,89.9,Yes,3,3.03,First Class
+10950,Humanities,4.2,4.1,7.7,3,83.0,No,5,2.61,Pass
+10951,Humanities,2.8,4.9,7.3,1,84.5,Yes,4,2.85,First Class
+10952,Business,3.3,5.0,9.4,0,82.2,Yes,4,2.66,Pass
+10953,STEM,3.5,4.5,7.6,0,84.7,Yes,6,2.74,Pass
+10954,Arts,2.3,5.5,6.6,4,88.8,Yes,5,2.61,Pass
+10955,Humanities,4.4,6.0,7.3,4,87.7,No,4,3.03,First Class
+10956,STEM,2.9,6.1,7.8,1,95.9,No,6,2.72,Pass
+10957,Humanities,3.2,3.0,9.1,3,86.6,Yes,4,2.96,First Class
+10958,STEM,2.3,4.3,7.3,2,85.0,No,2,2.6,Pass
+10959,STEM,0.5,7.0,6.3,5,83.0,No,6,2.34,Pass
+10960,Business,3.3,6.4,7.9,2,83.4,No,6,3.15,First Class
+10961,STEM,6.4,2.3,6.9,3,89.4,No,4,3.34,First Class
+10962,Humanities,4.4,5.4,7.2,0,91.8,Yes,6,3.1,First Class
+10963,STEM,3.5,1.2,8.0,2,86.6,No,2,2.65,Pass
+10964,STEM,3.2,4.9,7.6,5,82.6,No,5,2.77,Pass
+10965,STEM,3.5,8.2,7.6,2,82.5,No,4,2.99,First Class
+10966,STEM,4.2,3.1,7.3,1,85.2,No,4,3.16,First Class
+10967,Business,2.1,3.3,7.7,0,84.8,Yes,6,2.62,Pass
+10968,STEM,4.8,6.2,7.3,3,92.6,No,4,3.42,First Class
+10969,Humanities,4.4,2.0,8.1,2,81.9,Yes,3,3.49,First Class
+10970,Humanities,4.4,3.7,7.8,2,86.0,Yes,3,3.39,First Class
+10971,Business,4.0,5.9,7.7,5,87.4,Yes,5,2.95,First Class
+10972,Arts,3.5,3.7,8.4,0,78.9,No,3,2.68,Pass
+10973,Business,4.3,4.4,7.9,1,83.8,Yes,5,2.98,First Class
+10974,STEM,4.2,6.1,7.7,4,84.3,No,6,2.84,First Class
+10975,STEM,3.1,5.6,6.4,1,82.5,No,6,2.83,First Class
+10976,STEM,2.8,5.3,7.6,1,86.1,No,3,2.7,Pass
+10977,Humanities,3.6,4.2,8.0,2,85.7,Yes,5,2.92,First Class
+10978,STEM,5.4,5.5,7.9,3,86.2,No,6,3.35,First Class
+10979,Humanities,2.0,4.6,7.2,0,86.1,No,5,2.62,Pass
+10980,Humanities,1.7,5.6,7.1,4,91.0,No,5,2.52,Pass
+10981,STEM,3.7,3.9,7.3,3,93.0,No,5,3.25,First Class
+10982,Business,3.6,4.5,8.0,1,78.6,No,5,2.52,Pass
+10983,STEM,3.7,3.0,8.6,3,88.8,No,6,2.93,First Class
+10984,STEM,3.8,4.7,7.3,2,85.8,No,4,3.01,First Class
+10985,Business,3.2,3.3,8.5,2,86.5,Yes,5,2.89,First Class
+10986,Humanities,5.3,2.8,7.9,3,86.8,No,4,3.33,First Class
+10987,Business,1.6,5.3,7.5,5,84.4,No,5,2.65,Pass
+10988,Humanities,2.5,5.2,7.4,0,85.6,No,3,2.8,Pass
+10989,STEM,3.4,6.2,7.9,2,83.7,No,5,2.82,First Class
+10990,Business,1.5,4.0,8.0,2,80.2,Yes,3,2.49,Pass
+10991,Business,3.3,5.5,9.1,2,84.2,No,4,2.8,First Class
+10992,Business,5.5,5.8,6.8,2,89.5,No,4,3.48,First Class
+10993,STEM,3.5,5.6,7.8,0,88.6,No,4,2.89,First Class
+10994,Humanities,3.8,3.3,7.4,3,89.9,Yes,4,3.21,First Class
+10995,STEM,2.0,5.1,7.0,2,82.4,No,5,2.6,Pass
+10996,STEM,2.8,5.5,7.5,1,86.4,No,3,2.78,Pass
+10997,Arts,3.0,4.8,7.7,3,89.5,Yes,3,3.06,First Class
+10998,STEM,3.1,1.0,10.0,3,90.4,Yes,3,2.9,First Class
+10999,Arts,5.0,5.1,7.4,2,87.8,No,4,3.36,First Class
+11000,Humanities,4.2,8.8,6.2,1,86.1,Yes,8,2.96,First Class
+11001,STEM,2.2,4.2,8.0,2,85.4,No,4,2.6,Pass
+11002,Humanities,3.8,3.5,6.3,1,82.0,Yes,5,2.99,First Class
+11003,Business,4.1,5.5,7.4,1,86.1,No,6,3.06,First Class
+11004,Business,4.9,5.4,7.5,3,90.8,No,5,3.43,First Class
+11005,Business,5.4,6.9,7.7,0,91.0,No,5,3.49,First Class
+11006,Business,2.3,2.5,8.7,0,83.7,No,4,2.77,Pass
+11007,Business,2.5,6.1,7.1,0,85.9,No,6,2.54,Pass
+11008,Business,2.0,5.9,7.4,1,81.1,No,5,2.94,First Class
+11009,STEM,3.2,4.5,7.1,0,88.7,Yes,6,2.66,Pass
+11010,Humanities,4.1,5.4,6.7,5,86.6,No,5,3.17,First Class
+11011,STEM,4.7,6.7,7.5,1,86.5,Yes,5,3.19,First Class
+11012,Arts,3.4,6.4,6.5,0,84.6,No,6,2.68,Pass
+11013,Arts,3.1,2.7,7.6,1,85.5,Yes,3,2.91,First Class
+11014,STEM,3.7,6.3,6.7,4,84.6,Yes,6,2.9,First Class
+11015,Business,2.5,4.7,8.1,2,87.6,No,6,2.93,First Class
+11016,Arts,6.0,4.9,8.7,2,87.6,Yes,5,3.3,First Class
+11017,STEM,1.6,4.9,6.8,4,90.3,Yes,5,2.6,Pass
+11018,Humanities,3.7,4.5,6.3,2,92.3,No,5,2.71,Pass
+11019,Arts,5.9,6.9,7.1,1,85.5,No,6,3.57,Distinction
+11020,STEM,3.5,4.6,7.6,1,86.5,No,5,2.76,Pass
+11021,Business,3.3,2.8,8.1,2,83.3,No,4,2.92,First Class
+11022,STEM,3.1,4.1,7.4,1,84.4,Yes,4,2.84,First Class
+11023,Arts,3.3,5.1,7.4,3,93.9,No,5,2.98,First Class
+11024,Arts,5.1,7.0,7.4,1,86.9,Yes,6,3.31,First Class
+11025,Arts,0.8,5.9,8.3,2,84.5,No,4,2.72,Pass
+11026,Humanities,5.3,3.3,6.4,0,90.6,No,5,3.38,First Class
+11027,Business,1.8,9.3,6.8,1,80.1,No,5,2.64,Pass
+11028,Business,3.2,5.3,7.7,2,82.4,No,5,2.85,First Class
+11029,STEM,3.0,7.1,6.6,4,80.8,Yes,7,2.84,First Class
+11030,Business,4.2,4.5,8.8,2,83.5,No,5,2.94,First Class
+11031,STEM,1.6,5.8,7.1,3,72.5,No,5,2.54,Pass
+11032,Humanities,4.1,6.3,7.3,1,89.0,Yes,6,3.21,First Class
+11033,STEM,5.9,7.0,7.5,0,97.3,Yes,7,3.61,Distinction
+11034,STEM,1.9,6.7,7.0,0,84.8,No,7,2.43,Pass
+11035,STEM,3.7,6.4,6.1,1,80.8,No,6,2.83,First Class
+11036,Business,2.7,4.2,7.4,1,82.7,No,5,2.78,Pass
+11037,STEM,4.0,3.8,8.5,1,85.0,No,5,2.79,Pass
+11038,Business,3.5,5.4,7.3,3,82.2,Yes,3,3.17,First Class
+11039,STEM,2.7,6.5,6.8,0,88.7,No,5,2.81,First Class
+11040,STEM,4.1,4.4,8.3,2,90.1,No,6,3.11,First Class
+11041,Humanities,5.7,6.7,7.0,2,84.2,Yes,7,3.13,First Class
+11042,Business,3.3,7.4,6.9,2,88.8,No,6,2.67,Pass
+11043,STEM,4.4,3.2,7.9,2,93.3,Yes,2,3.2,First Class
+11044,Humanities,1.9,3.3,8.4,1,91.9,Yes,4,2.81,First Class
+11045,Business,2.4,4.5,9.4,1,96.3,Yes,3,3.03,First Class
+11046,Humanities,4.1,5.4,8.1,3,83.3,No,5,3.0,First Class
+11047,STEM,5.3,3.9,8.5,4,99.6,No,3,3.57,Distinction
+11048,STEM,3.9,7.2,6.9,1,85.3,No,5,2.94,First Class
+11049,Business,3.1,5.6,6.8,0,83.4,Yes,3,2.96,First Class
+11050,STEM,3.5,4.9,7.6,4,87.5,No,6,3.13,First Class
+11051,Business,2.0,2.2,8.1,1,82.1,No,3,2.77,Pass
+11052,Humanities,4.2,2.4,7.2,2,88.7,No,4,3.25,First Class
+11053,Arts,4.6,5.3,7.4,2,82.2,No,5,3.1,First Class
+11054,Business,3.0,1.0,8.5,0,84.6,No,2,2.7,Pass
+11055,Arts,2.9,6.6,7.6,2,90.7,Yes,4,2.77,Pass
+11056,STEM,3.8,4.5,8.0,2,86.4,No,3,3.11,First Class
+11057,Business,3.0,10.6,7.0,1,86.1,No,6,2.77,Pass
+11058,Humanities,3.4,9.0,6.6,2,88.0,No,7,2.92,First Class
+11059,Humanities,6.0,4.5,7.2,3,93.9,Yes,4,3.79,Distinction
+11060,Humanities,3.2,4.6,6.8,2,79.2,Yes,7,2.81,First Class
+11061,Business,3.1,6.6,8.6,0,88.0,No,6,3.02,First Class
+11062,Arts,2.7,7.9,7.2,2,84.2,Yes,7,2.7,Pass
+11063,Business,4.4,1.9,7.8,3,87.9,Yes,3,3.06,First Class
+11064,Humanities,3.3,1.6,7.4,3,90.2,No,5,2.94,First Class
+11065,Humanities,2.7,3.7,9.9,2,80.5,No,3,2.64,Pass
+11066,Business,5.1,5.8,6.6,1,84.1,No,5,3.4,First Class
+11067,STEM,5.2,5.7,7.1,3,80.5,No,5,3.25,First Class
+11068,STEM,2.8,6.7,7.6,3,83.1,Yes,6,2.78,Pass
+11069,STEM,1.3,2.6,8.5,0,88.8,No,4,2.78,Pass
+11070,STEM,4.7,1.0,8.8,2,87.2,Yes,2,2.96,First Class
+11071,STEM,2.7,6.3,8.7,1,79.9,No,4,2.79,Pass
+11072,STEM,4.4,3.3,8.1,3,85.4,No,5,2.9,First Class
+11073,STEM,1.1,1.2,7.5,1,77.4,No,4,2.41,Pass
+11074,STEM,4.6,5.1,7.3,2,83.0,Yes,4,3.04,First Class
+11075,Arts,2.0,6.2,7.7,4,86.0,No,4,2.81,First Class
+11076,Humanities,4.4,4.6,9.0,3,82.6,Yes,4,3.1,First Class
+11077,STEM,3.5,4.0,6.7,4,90.7,No,5,3.19,First Class
+11078,Business,2.4,4.5,8.5,5,84.5,No,6,2.56,Pass
+11079,STEM,3.0,4.1,7.9,0,86.0,No,3,3.01,First Class
+11080,Arts,4.3,2.4,8.5,2,86.1,Yes,3,3.17,First Class
+11081,Business,3.6,3.5,7.7,2,89.4,No,4,2.8,First Class
+11082,STEM,4.2,5.7,6.8,4,90.2,No,7,2.91,First Class
+11083,Humanities,5.9,5.4,7.9,1,90.4,Yes,5,3.4,First Class
+11084,Business,1.6,5.1,8.1,5,86.2,No,4,2.8,First Class
+11085,Arts,5.4,3.0,8.5,2,87.7,Yes,4,3.4,First Class
+11086,Humanities,3.6,4.5,7.6,3,88.5,No,4,2.84,First Class
+11087,Humanities,2.4,1.0,7.8,0,83.6,No,2,2.79,Pass
+11088,STEM,1.9,5.1,6.5,1,84.3,No,4,2.94,First Class
+11089,Arts,3.3,7.4,7.8,3,84.8,No,7,2.78,Pass
+11090,STEM,4.6,2.1,8.2,0,85.7,Yes,4,3.11,First Class
+11091,Arts,3.3,3.7,7.1,3,83.3,Yes,4,2.95,First Class
+11092,Humanities,5.3,5.4,7.0,0,90.2,No,5,3.43,First Class
+11093,Humanities,1.8,7.1,7.0,3,89.4,No,6,2.55,Pass
+11094,Humanities,3.5,4.0,6.7,2,90.9,Yes,5,3.07,First Class
+11095,STEM,2.0,3.6,7.3,2,79.4,No,5,2.52,Pass
+11096,STEM,3.9,1.3,7.3,3,91.9,No,3,3.26,First Class
+11097,STEM,4.6,5.0,7.2,1,86.2,Yes,6,3.11,First Class
+11098,STEM,3.0,8.5,6.6,0,88.0,No,6,2.87,First Class
+11099,Business,0.5,5.3,6.5,0,79.0,Yes,4,2.19,Pass
+11100,STEM,3.7,4.8,9.0,2,87.1,No,4,2.91,First Class
+11101,STEM,4.0,5.4,8.4,2,88.1,Yes,3,3.28,First Class
+11102,Arts,4.0,4.8,7.0,3,80.8,No,7,2.84,First Class
+11103,Business,5.0,3.3,7.9,2,90.4,No,5,3.3,First Class
+11104,Arts,2.2,6.3,7.7,2,90.0,No,4,2.73,Pass
+11105,Arts,4.3,5.2,8.3,2,86.5,No,4,3.24,First Class
+11106,STEM,4.9,4.8,7.0,0,93.4,No,4,3.23,First Class
+11107,STEM,1.4,3.0,8.7,1,82.9,Yes,5,2.46,Pass
+11108,Business,3.9,7.1,6.9,5,90.1,No,4,3.19,First Class
+11109,Business,2.9,6.0,6.5,4,76.6,No,6,2.82,First Class
+11110,STEM,3.4,3.8,8.3,1,95.8,No,4,3.01,First Class
+11111,Business,3.9,6.6,8.2,2,92.7,Yes,6,3.35,First Class
+11112,STEM,2.9,3.9,9.6,3,84.4,Yes,4,2.89,First Class
+11113,STEM,2.7,3.4,7.0,2,77.3,No,2,2.59,Pass
+11114,Humanities,3.5,3.4,8.3,0,87.4,No,4,3.06,First Class
+11115,Humanities,2.2,1.6,7.9,0,78.9,No,2,2.63,Pass
+11116,Humanities,2.2,5.6,8.1,2,86.4,No,5,2.76,Pass
+11117,STEM,4.3,1.5,7.0,5,88.8,Yes,5,3.11,First Class
+11118,Business,2.1,2.6,7.1,3,80.8,No,2,2.72,Pass
+11119,STEM,4.3,1.1,7.6,0,91.6,No,2,3.12,First Class
+11120,STEM,4.1,4.6,7.7,1,90.1,No,4,3.27,First Class
+11121,Business,1.4,4.5,7.3,3,87.6,Yes,4,2.43,Pass
+11122,Arts,2.7,4.2,8.2,3,85.3,Yes,5,2.6,Pass
+11123,Business,4.9,2.9,8.5,2,82.3,Yes,3,3.24,First Class
+11124,Business,2.3,2.7,8.4,2,88.7,No,4,3.03,First Class
+11125,Business,2.9,5.6,8.6,0,84.4,Yes,4,2.78,Pass
+11126,Humanities,4.1,3.8,8.0,3,81.3,Yes,4,3.08,First Class
+11127,STEM,4.4,5.4,6.6,3,92.7,No,6,3.31,First Class
+11128,Humanities,3.2,3.2,8.8,1,94.2,Yes,3,3.2,First Class
+11129,STEM,2.8,5.1,7.2,3,85.2,Yes,6,2.7,Pass
+11130,STEM,5.2,7.1,7.8,1,96.9,Yes,6,3.2,First Class
+11131,Business,5.6,5.9,8.4,0,89.1,Yes,6,2.98,First Class
+11132,Humanities,4.7,4.1,8.0,1,86.1,No,4,3.13,First Class
+11133,STEM,3.6,5.3,6.5,1,83.8,No,6,3.06,First Class
+11134,STEM,2.5,4.4,7.1,1,91.6,No,5,2.68,Pass
+11135,Business,2.5,4.8,8.6,2,81.9,No,4,2.81,First Class
+11136,STEM,4.1,4.2,7.5,2,89.9,No,5,2.96,First Class
+11137,Business,4.0,4.5,7.7,2,84.6,No,5,3.0,First Class
+11138,Humanities,5.2,5.2,8.0,1,86.4,Yes,3,3.4,First Class
+11139,Humanities,4.3,3.0,8.3,0,91.3,Yes,5,3.03,First Class
+11140,Humanities,1.7,3.0,8.2,2,82.5,No,2,2.69,Pass
+11141,Business,4.8,2.3,7.8,2,86.1,Yes,3,3.17,First Class
+11142,STEM,2.3,1.9,7.9,1,89.3,Yes,3,2.93,First Class
+11143,Business,3.0,2.6,8.6,4,92.0,No,4,3.01,First Class
+11144,Humanities,3.8,5.1,7.9,3,89.1,No,6,2.98,First Class
+11145,STEM,5.9,3.2,7.5,4,86.5,Yes,2,3.71,Distinction
+11146,Business,7.2,5.7,8.0,2,88.6,Yes,4,3.76,Distinction
+11147,Business,4.2,4.9,7.5,0,87.4,No,3,3.07,First Class
+11148,Business,3.3,1.3,7.6,3,87.2,No,3,2.96,First Class
+11149,Business,4.1,6.0,6.9,1,83.0,Yes,6,2.96,First Class
+11150,Business,4.6,6.3,6.6,2,90.4,No,7,3.11,First Class
+11151,Business,3.1,3.0,7.7,0,86.1,No,4,3.27,First Class
+11152,Business,5.7,5.6,8.2,3,81.9,No,6,3.27,First Class
+11153,Business,3.8,3.3,7.3,0,82.8,Yes,5,2.63,Pass
+11154,Business,4.1,5.0,7.7,4,84.9,Yes,4,2.96,First Class
+11155,Humanities,4.3,2.5,7.4,4,86.9,No,2,2.89,First Class
+11156,Business,4.0,1.6,7.9,2,94.4,No,4,3.15,First Class
+11157,STEM,4.5,4.1,6.6,3,88.4,Yes,3,2.91,First Class
+11158,Business,2.8,4.6,7.5,2,81.9,No,6,2.56,Pass
+11159,Business,2.8,4.1,7.6,3,86.3,Yes,4,2.61,Pass
+11160,STEM,2.2,2.7,8.4,2,83.2,Yes,5,2.71,Pass
+11161,Business,4.0,4.1,7.8,3,88.1,No,4,3.1,First Class
+11162,STEM,4.4,5.3,6.6,2,89.6,Yes,5,3.17,First Class
+11163,STEM,4.0,4.7,8.3,4,91.7,No,5,3.1,First Class
+11164,Business,5.5,5.1,7.6,2,88.5,No,5,3.12,First Class
+11165,STEM,3.5,3.6,7.9,2,92.7,No,4,3.15,First Class
+11166,Business,4.3,6.9,7.2,3,90.8,No,6,3.39,First Class
+11167,Business,2.2,2.7,7.6,3,81.8,No,3,2.77,Pass
+11168,Humanities,3.0,5.7,7.6,2,94.5,Yes,4,2.95,First Class
+11169,STEM,4.3,6.9,7.6,1,88.5,No,7,2.82,First Class
+11170,STEM,4.5,5.7,6.2,2,84.1,No,6,2.89,First Class
+11171,Humanities,3.1,4.4,7.3,5,92.4,Yes,5,3.03,First Class
+11172,Arts,3.4,3.8,7.6,3,94.4,Yes,6,3.15,First Class
+11173,Humanities,1.7,6.7,7.6,3,83.9,Yes,5,2.59,Pass
+11174,STEM,3.1,2.2,8.8,0,83.7,No,5,2.95,First Class
+11175,Humanities,4.6,3.1,7.3,2,86.8,No,4,3.26,First Class
+11176,Humanities,4.2,4.1,7.3,2,89.9,No,3,3.24,First Class
+11177,Business,4.1,7.0,6.9,3,92.0,No,8,2.92,First Class
+11178,STEM,3.6,5.5,6.9,0,88.6,No,6,2.95,First Class
+11179,Business,3.5,3.1,7.6,4,86.6,No,4,2.85,First Class
+11180,Humanities,2.7,4.2,8.3,2,91.2,No,5,2.86,First Class
+11181,Arts,4.3,3.7,7.0,1,86.0,No,4,3.16,First Class
+11182,STEM,4.0,3.5,8.1,1,90.9,No,5,3.34,First Class
+11183,Humanities,4.1,6.6,6.1,1,85.8,No,3,2.89,First Class
+11184,Arts,2.9,2.3,7.6,2,87.2,No,3,2.99,First Class
+11185,STEM,0.9,7.7,7.1,0,82.6,No,7,2.55,Pass
+11186,Arts,4.8,6.3,8.5,1,87.6,No,5,3.31,First Class
+11187,Business,2.9,6.8,7.1,3,84.0,No,6,2.88,First Class
+11188,STEM,2.5,4.0,6.2,0,90.3,No,3,2.95,First Class
+11189,STEM,4.3,4.5,6.2,1,84.3,No,7,3.17,First Class
+11190,Business,3.0,2.2,8.0,2,82.7,No,5,2.64,Pass
+11191,STEM,4.8,3.9,8.1,2,96.2,No,4,3.14,First Class
+11192,Humanities,4.2,5.7,7.7,3,91.0,Yes,5,3.14,First Class
+11193,STEM,4.3,7.1,7.3,2,77.6,Yes,7,2.55,Pass
+11194,Humanities,1.9,2.8,8.8,3,82.0,No,5,2.73,Pass
+11195,STEM,5.0,4.1,7.3,2,80.7,No,5,3.27,First Class
+11196,Business,3.8,4.5,8.3,0,82.8,No,7,2.8,First Class
+11197,Arts,3.1,2.3,6.9,1,73.1,No,3,2.67,Pass
+11198,Arts,3.7,5.9,6.8,2,85.9,No,4,2.96,First Class
+11199,Business,1.4,3.5,6.6,2,79.1,Yes,3,2.51,Pass
+11200,STEM,4.0,4.4,7.4,3,87.0,Yes,5,3.04,First Class
+11201,Business,2.3,4.0,7.8,2,78.2,No,4,2.69,Pass
+11202,STEM,1.9,3.4,8.0,2,84.6,Yes,4,2.63,Pass
+11203,STEM,1.7,4.8,7.7,1,82.3,No,5,2.66,Pass
+11204,STEM,4.8,4.4,6.9,1,93.8,No,6,3.31,First Class
+11205,Humanities,2.7,4.1,7.6,2,90.9,No,3,2.85,First Class
+11206,Business,5.3,3.5,6.7,2,91.5,No,4,3.58,Distinction
+11207,Business,2.9,5.4,8.5,2,84.1,No,5,2.56,Pass
+11208,Humanities,1.5,7.8,7.0,1,91.7,Yes,6,2.6,Pass
+11209,STEM,2.2,5.1,7.3,3,78.4,No,4,2.75,Pass
+11210,Arts,5.0,6.6,8.4,4,82.4,No,6,2.98,First Class
+11211,Humanities,3.3,2.3,7.1,1,85.6,Yes,2,3.03,First Class
+11212,Humanities,2.8,5.1,6.8,2,94.4,Yes,5,3.02,First Class
+11213,STEM,3.7,2.8,7.1,5,85.6,Yes,4,2.85,First Class
+11214,Business,4.1,2.1,7.9,1,86.2,Yes,3,3.1,First Class
+11215,Business,4.8,3.5,8.0,2,82.0,No,5,3.09,First Class
+11216,STEM,5.2,6.9,7.7,0,92.1,No,5,3.25,First Class
+11217,STEM,3.1,6.5,9.2,2,89.5,No,6,3.19,First Class
+11218,Business,1.9,5.2,6.0,0,87.4,No,5,2.53,Pass
+11219,Business,3.0,2.0,8.5,5,83.1,No,4,2.98,First Class
+11220,STEM,3.8,4.4,7.3,3,83.7,Yes,5,2.87,First Class
+11221,Arts,2.3,5.3,7.2,3,79.6,No,4,2.48,Pass
+11222,STEM,2.4,5.1,7.2,3,85.2,No,3,2.8,First Class
+11223,Humanities,3.9,1.5,7.4,2,82.4,No,4,3.09,First Class
+11224,Arts,3.4,3.2,9.0,2,81.4,No,4,3.03,First Class
+11225,Humanities,3.5,4.7,8.2,4,84.6,No,5,3.14,First Class
+11226,Humanities,2.6,5.8,7.5,5,83.2,Yes,5,3.16,First Class
+11227,STEM,3.2,1.0,9.1,2,83.7,No,2,2.98,First Class
+11228,STEM,2.4,4.5,6.6,4,86.7,No,7,2.56,Pass
+11229,Arts,4.6,5.1,6.6,2,87.8,Yes,4,3.26,First Class
+11230,Humanities,4.7,6.3,5.8,2,86.5,No,7,3.05,First Class
+11231,Business,1.3,6.0,7.0,2,84.3,No,5,2.64,Pass
+11232,STEM,2.4,5.8,7.6,1,80.9,Yes,5,2.46,Pass
+11233,STEM,1.7,3.4,8.0,0,84.5,No,4,2.98,First Class
+11234,STEM,2.7,1.4,8.3,1,85.9,Yes,2,3.02,First Class
+11235,Business,3.4,4.1,6.7,2,80.1,No,5,2.55,Pass
+11236,STEM,1.8,6.6,8.0,2,88.1,Yes,7,2.47,Pass
+11237,Business,2.4,7.3,7.5,2,81.3,No,6,2.73,Pass
+11238,Humanities,2.3,6.1,8.0,5,85.1,Yes,5,2.86,First Class
+11239,Arts,3.7,5.6,6.2,2,91.2,Yes,4,2.88,First Class
+11240,STEM,3.6,5.5,7.7,2,90.0,Yes,5,3.09,First Class
+11241,Business,2.6,3.8,7.0,0,85.3,No,7,2.4,Pass
+11242,Business,3.7,4.6,7.4,0,85.0,No,4,2.96,First Class
+11243,Business,2.8,7.8,7.6,3,89.2,No,5,3.0,First Class
+11244,Business,3.2,3.1,7.9,2,88.5,No,3,2.88,First Class
+11245,Business,5.5,7.7,6.5,3,86.1,No,6,3.03,First Class
+11246,Humanities,5.1,4.2,7.6,0,85.0,Yes,2,3.35,First Class
+11247,STEM,1.9,7.2,6.3,2,76.0,No,6,2.34,Pass
+11248,STEM,4.5,2.3,8.7,1,88.0,Yes,2,3.33,First Class
+11249,Arts,4.5,5.9,7.3,1,87.0,No,4,3.04,First Class
+11250,Humanities,2.1,3.5,8.7,0,89.1,No,5,2.62,Pass
+11251,Business,4.5,2.3,7.6,0,88.8,No,3,2.93,First Class
+11252,Humanities,5.3,5.2,7.1,1,93.8,Yes,5,3.41,First Class
+11253,STEM,2.2,6.6,6.9,0,81.8,No,7,2.51,Pass
+11254,STEM,2.4,3.3,8.5,5,89.4,Yes,2,2.7,Pass
+11255,Business,4.7,2.1,7.5,1,85.5,Yes,2,3.28,First Class
+11256,Humanities,3.8,4.6,8.1,0,89.7,Yes,5,3.2,First Class
+11257,STEM,4.2,4.6,7.3,1,81.2,No,6,2.9,First Class
+11258,Humanities,3.9,5.8,6.1,2,87.6,No,4,3.1,First Class
+11259,STEM,4.0,6.5,6.9,0,78.8,Yes,6,2.9,First Class
+11260,Humanities,1.9,4.7,6.9,4,83.2,Yes,5,2.4,Pass
+11261,STEM,4.8,8.1,7.1,5,89.5,No,4,3.54,Distinction
+11262,Business,4.9,5.2,6.6,1,85.8,No,6,3.06,First Class
+11263,STEM,3.2,4.2,8.4,2,81.7,Yes,5,2.9,First Class
+11264,Humanities,3.4,1.9,8.0,0,89.5,Yes,3,3.16,First Class
+11265,STEM,1.7,4.3,7.6,2,83.6,No,6,2.5,Pass
+11266,STEM,4.1,4.2,8.1,2,85.0,No,5,3.09,First Class
+11267,STEM,4.2,6.5,8.0,1,87.2,No,5,3.09,First Class
+11268,Humanities,3.4,5.6,7.5,1,96.7,No,5,2.87,First Class
+11269,Humanities,4.8,2.7,7.3,3,92.4,Yes,3,3.29,First Class
+11270,STEM,3.1,5.1,6.3,2,90.4,Yes,5,2.82,First Class
+11271,Business,4.2,6.0,6.9,1,88.8,Yes,6,2.98,First Class
+11272,Business,2.3,7.6,6.8,3,85.4,Yes,6,2.47,Pass
+11273,Business,3.5,6.4,7.4,2,76.6,No,3,3.02,First Class
+11274,STEM,3.3,6.2,7.2,4,83.2,No,7,3.02,First Class
+11275,Humanities,3.8,4.9,8.1,0,84.6,No,5,3.1,First Class
+11276,STEM,3.1,5.5,7.1,3,78.2,Yes,5,2.93,First Class
+11277,STEM,3.3,7.0,7.2,3,81.4,No,7,2.71,Pass
+11278,Arts,4.5,2.4,8.7,0,79.5,No,5,2.91,First Class
+11279,STEM,3.0,4.2,8.0,3,85.4,Yes,1,2.84,First Class
+11280,Humanities,1.6,3.4,7.9,2,87.2,No,4,2.71,Pass
+11281,Humanities,5.6,5.5,7.0,4,93.1,Yes,4,3.49,First Class
+11282,Business,5.2,7.0,6.7,0,89.8,Yes,6,3.21,First Class
+11283,Humanities,1.9,3.7,7.2,2,80.5,No,4,2.77,Pass
+11284,STEM,4.3,1.0,7.8,2,79.5,No,4,3.08,First Class
+11285,STEM,2.9,4.1,8.3,5,78.4,Yes,4,2.63,Pass
+11286,Humanities,3.8,6.4,7.2,1,81.5,Yes,4,2.87,First Class
+11287,STEM,3.9,5.8,6.5,5,83.1,No,5,3.05,First Class
+11288,STEM,3.2,5.6,8.7,4,85.2,No,5,3.01,First Class
+11289,STEM,2.6,4.3,8.0,1,81.0,No,5,2.74,Pass
+11290,STEM,2.7,2.5,7.0,3,86.6,Yes,3,3.15,First Class
+11291,STEM,2.4,5.7,7.2,5,84.0,Yes,6,2.89,First Class
+11292,STEM,2.5,3.3,8.0,1,85.0,Yes,3,2.86,First Class
+11293,Humanities,3.4,8.7,8.2,2,90.7,Yes,6,2.79,Pass
+11294,Business,2.6,5.8,6.7,2,80.4,Yes,5,2.49,Pass
+11295,Business,4.3,3.8,8.4,1,88.9,Yes,4,3.09,First Class
+11296,STEM,5.3,3.7,8.7,0,88.3,No,5,3.4,First Class
+11297,STEM,2.8,4.6,7.2,1,84.0,Yes,3,3.1,First Class
+11298,STEM,3.8,4.4,7.5,1,90.1,No,4,3.14,First Class
+11299,Humanities,4.1,6.8,6.5,2,90.4,Yes,6,3.23,First Class
+11300,Business,4.1,5.1,7.4,1,83.1,No,7,2.85,First Class
+11301,STEM,3.6,3.5,7.8,4,85.6,Yes,3,3.1,First Class
+11302,Arts,4.4,8.2,7.5,3,88.4,No,8,3.12,First Class
+11303,STEM,4.1,4.9,8.3,0,85.8,Yes,6,2.67,Pass
+11304,Humanities,2.0,6.2,6.9,3,86.8,No,5,2.59,Pass
+11305,Business,4.5,3.7,6.3,3,88.6,No,4,3.32,First Class
+11306,Business,4.6,5.5,7.4,5,94.8,No,4,3.31,First Class
+11307,Business,2.6,5.4,7.8,0,79.0,Yes,5,2.48,Pass
+11308,Business,3.5,1.4,8.3,1,85.8,No,2,2.69,Pass
+11309,STEM,4.3,8.4,6.8,4,83.5,No,6,2.93,First Class
+11310,Business,3.2,7.1,7.4,4,88.3,Yes,7,2.81,First Class
+11311,STEM,4.8,4.1,8.7,3,81.3,No,3,3.01,First Class
+11312,Business,6.3,2.8,8.0,3,91.0,No,3,3.59,Distinction
+11313,Humanities,2.6,5.4,7.3,0,82.5,No,3,2.84,First Class
+11314,Business,1.8,5.0,7.3,2,81.3,No,5,2.64,Pass
+11315,Humanities,3.9,5.4,7.4,1,80.9,No,5,2.55,Pass
+11316,Humanities,4.4,5.1,8.7,1,85.4,No,5,2.89,First Class
+11317,Humanities,3.2,5.7,7.4,3,90.2,No,5,2.89,First Class
+11318,Business,5.2,7.4,7.1,0,88.2,No,6,3.33,First Class
+11319,STEM,1.9,5.8,7.2,2,86.8,No,6,2.69,Pass
+11320,STEM,4.3,2.9,8.6,4,93.9,No,4,3.32,First Class
+11321,STEM,2.8,7.3,8.6,1,86.4,No,6,2.71,Pass
+11322,STEM,5.6,7.8,7.4,5,86.4,Yes,6,3.2,First Class
+11323,Business,5.9,10.5,6.7,5,90.9,No,8,3.18,First Class
+11324,STEM,2.6,2.8,8.0,2,82.9,Yes,4,2.85,First Class
+11325,Arts,2.8,5.2,5.9,1,83.4,Yes,6,2.6,Pass
+11326,STEM,4.5,1.1,8.6,1,81.4,Yes,4,3.19,First Class
+11327,STEM,3.0,5.8,7.6,2,89.3,No,5,2.9,First Class
+11328,Business,3.4,3.8,8.1,1,84.6,Yes,5,2.87,First Class
+11329,Business,3.5,8.3,6.6,1,87.0,No,7,2.76,Pass
+11330,Humanities,1.2,3.4,7.7,5,79.3,No,2,2.31,Pass
+11331,Humanities,3.5,1.8,7.8,1,87.9,Yes,5,2.86,First Class
+11332,Business,2.7,4.0,8.5,3,82.2,Yes,4,2.7,Pass
+11333,STEM,2.9,1.2,7.9,0,84.9,No,3,2.52,Pass
+11334,Arts,5.2,6.2,8.8,2,91.8,No,5,3.28,First Class
+11335,Arts,2.0,1.1,8.5,4,87.6,No,3,2.91,First Class
+11336,Business,4.5,4.9,6.7,1,87.3,No,5,3.19,First Class
+11337,STEM,3.2,1.1,8.1,1,78.7,No,2,2.78,Pass
+11338,Business,3.2,4.2,7.3,3,97.8,No,6,3.01,First Class
+11339,STEM,4.4,7.8,5.6,3,94.3,No,6,3.08,First Class
+11340,STEM,3.9,5.4,8.6,3,89.6,No,4,3.1,First Class
+11341,STEM,4.2,3.2,8.3,1,84.0,No,3,3.33,First Class
+11342,Humanities,4.7,4.7,7.9,1,87.1,Yes,5,3.3,First Class
+11343,Business,3.1,4.8,7.7,5,83.5,No,5,2.9,First Class
+11344,Business,2.8,5.7,6.5,4,90.4,No,6,2.75,Pass
+11345,Business,2.2,2.3,7.7,2,85.7,No,3,2.89,First Class
+11346,Humanities,2.5,5.9,8.1,3,81.9,Yes,3,2.49,Pass
+11347,STEM,7.0,1.0,7.3,2,88.6,No,4,3.6,Distinction
+11348,STEM,5.0,3.7,5.9,2,92.5,Yes,6,3.33,First Class
+11349,Arts,1.9,3.9,7.7,1,90.7,Yes,3,2.88,First Class
+11350,STEM,1.9,5.9,7.4,2,90.4,Yes,7,2.73,Pass
+11351,Business,4.1,4.8,7.7,2,89.9,No,5,3.13,First Class
+11352,Humanities,4.2,2.3,8.5,0,86.0,Yes,3,3.07,First Class
+11353,Humanities,4.2,3.0,8.3,2,74.0,Yes,3,3.01,First Class
+11354,Business,3.2,5.2,7.7,3,87.0,Yes,3,2.8,First Class
+11355,Humanities,3.3,4.7,8.5,3,86.0,No,5,2.75,Pass
+11356,Business,3.9,3.8,6.7,2,87.2,Yes,4,3.07,First Class
+11357,Arts,3.6,3.9,8.1,4,86.5,Yes,3,3.04,First Class
+11358,Humanities,0.8,6.1,8.0,0,77.7,No,6,2.0,Pass
+11359,STEM,3.2,3.9,6.9,2,88.1,No,3,3.07,First Class
+11360,Humanities,2.5,4.6,6.6,3,87.5,Yes,3,2.94,First Class
+11361,Arts,3.7,8.7,6.5,2,89.2,Yes,7,2.93,First Class
+11362,STEM,7.1,2.2,7.3,1,94.3,Yes,4,4.0,Distinction
+11363,Humanities,3.9,1.5,8.6,0,89.1,No,3,3.0,First Class
+11364,Humanities,3.1,6.2,7.0,4,84.1,No,5,2.77,Pass
+11365,Business,4.6,3.6,7.1,2,87.2,No,7,3.01,First Class
+11366,STEM,4.1,4.2,7.2,4,87.3,Yes,4,3.06,First Class
+11367,Business,4.0,3.4,8.6,2,87.2,No,4,3.04,First Class
+11368,Arts,4.2,4.3,7.6,3,91.1,Yes,4,2.97,First Class
+11369,STEM,6.0,7.7,6.9,3,91.7,Yes,6,3.32,First Class
+11370,STEM,2.1,6.2,7.4,3,92.9,No,6,2.73,Pass
+11371,Arts,4.1,6.4,8.2,2,95.7,No,6,3.3,First Class
+11372,STEM,2.4,2.3,7.5,2,85.2,Yes,2,3.15,First Class
+11373,Business,4.2,2.7,8.8,3,71.7,No,3,3.1,First Class
+11374,Humanities,2.4,1.0,8.4,2,89.8,No,3,2.73,Pass
+11375,STEM,3.0,3.3,7.7,2,83.4,No,5,2.7,Pass
+11376,Business,3.1,6.5,9.1,0,82.6,No,5,2.79,Pass
+11377,Humanities,4.7,5.7,6.7,4,86.0,No,6,3.37,First Class
+11378,Humanities,4.6,4.4,7.4,0,85.7,No,4,3.14,First Class
+11379,STEM,2.0,4.8,6.8,2,86.9,No,6,2.41,Pass
+11380,Humanities,3.6,3.6,8.5,2,80.0,No,5,2.77,Pass
+11381,STEM,2.6,5.2,8.8,2,80.9,Yes,3,2.88,First Class
+11382,STEM,2.0,6.2,8.6,3,85.8,No,4,2.8,Pass
+11383,Arts,3.2,1.9,8.9,0,88.4,Yes,2,3.0,First Class
+11384,STEM,3.1,5.3,7.4,2,88.3,Yes,6,2.97,First Class
+11385,Business,6.4,6.5,7.0,3,86.5,No,4,3.14,First Class
+11386,STEM,4.0,4.1,6.5,3,82.9,Yes,4,3.01,First Class
+11387,Business,1.8,6.1,8.9,1,82.2,No,5,2.69,Pass
+11388,STEM,2.8,9.9,7.2,4,86.3,No,7,2.61,Pass
+11389,Arts,4.7,4.6,7.2,3,93.6,No,5,3.13,First Class
+11390,Humanities,6.0,5.5,8.3,4,81.0,Yes,4,3.07,First Class
+11391,STEM,1.6,3.5,7.2,2,83.0,Yes,5,2.78,Pass
+11392,STEM,1.2,5.1,8.0,2,78.2,No,4,2.33,Pass
+11393,STEM,5.7,5.6,7.2,4,82.3,No,5,3.31,First Class
+11394,Humanities,4.0,5.2,8.0,4,90.6,Yes,5,3.17,First Class
+11395,STEM,2.5,3.0,7.9,2,87.1,Yes,4,3.02,First Class
+11396,Business,4.1,5.2,6.5,1,88.8,No,5,3.05,First Class
+11397,Humanities,0.5,7.4,7.4,2,86.3,Yes,5,2.3,Pass
+11398,STEM,3.5,5.6,8.2,2,84.3,No,4,2.94,First Class
+11399,Humanities,3.9,6.5,7.3,1,84.9,No,5,3.15,First Class
+11400,Business,4.6,4.4,8.2,1,96.3,No,3,3.33,First Class
+11401,STEM,2.3,6.1,6.7,4,83.8,Yes,5,2.52,Pass
+11402,STEM,3.6,5.3,7.5,0,89.3,Yes,5,2.75,Pass
+11403,STEM,2.4,3.1,7.5,3,84.9,Yes,3,2.61,Pass
+11404,Business,3.8,5.4,8.0,1,79.2,No,6,2.97,First Class
+11405,Business,2.4,3.0,7.9,1,76.7,No,5,2.54,Pass
+11406,Humanities,3.0,3.7,8.3,0,83.3,No,3,2.79,Pass
+11407,Business,2.3,5.1,8.4,1,89.0,No,6,2.61,Pass
+11408,Business,4.3,5.3,8.0,3,90.3,Yes,5,3.15,First Class
+11409,Humanities,4.5,2.7,8.1,4,91.1,No,4,3.18,First Class
+11410,Business,3.2,6.7,6.6,1,81.9,No,5,2.76,Pass
+11411,STEM,3.5,5.8,7.4,2,92.7,No,6,3.19,First Class
+11412,STEM,1.8,3.5,7.5,2,80.3,Yes,5,2.77,Pass
+11413,STEM,3.1,2.0,7.8,4,86.6,No,3,2.72,Pass
+11414,STEM,3.4,4.5,7.4,3,86.1,No,3,3.02,First Class
+11415,Humanities,6.6,4.0,6.9,2,89.3,No,3,3.5,First Class
+11416,Arts,2.2,5.0,6.3,3,90.0,Yes,5,2.69,Pass
+11417,STEM,5.3,4.1,7.1,3,85.5,No,5,3.27,First Class
+11418,STEM,4.7,1.2,8.2,0,82.2,Yes,4,3.1,First Class
+11419,Humanities,3.8,4.1,6.7,2,86.7,No,4,3.05,First Class
+11420,Arts,5.6,4.2,7.6,4,87.1,No,3,3.49,First Class
+11421,STEM,3.9,5.9,8.7,3,100.0,No,4,3.29,First Class
+11422,Humanities,4.0,3.5,8.5,2,89.5,No,5,2.96,First Class
+11423,STEM,3.4,7.8,8.3,2,84.5,No,5,2.79,Pass
+11424,STEM,5.0,1.4,8.3,1,83.7,Yes,3,3.01,First Class
+11425,Arts,4.8,7.2,8.0,2,80.3,Yes,4,2.97,First Class
+11426,Arts,2.7,4.4,7.2,3,81.2,No,5,3.01,First Class
+11427,STEM,1.9,6.3,7.0,2,84.8,No,5,2.5,Pass
+11428,Arts,3.3,4.9,5.7,3,91.6,Yes,6,2.73,Pass
+11429,Humanities,2.5,6.9,8.2,4,89.5,Yes,6,2.81,First Class
+11430,Business,3.4,4.1,8.8,1,87.0,No,4,2.96,First Class
+11431,Humanities,5.0,2.8,7.4,2,86.7,No,4,3.22,First Class
+11432,Humanities,3.0,7.4,7.1,2,86.6,No,5,3.03,First Class
+11433,Humanities,3.4,4.6,7.1,3,84.1,Yes,3,3.03,First Class
+11434,Business,3.6,5.2,7.8,1,93.2,No,4,3.01,First Class
+11435,STEM,4.5,7.0,8.0,2,86.7,No,6,3.03,First Class
+11436,STEM,0.8,2.9,6.8,4,82.6,No,4,2.33,Pass
+11437,STEM,2.8,5.9,7.8,2,76.5,No,5,2.77,Pass
+11438,Business,3.8,3.7,7.6,4,85.7,Yes,4,2.96,First Class
+11439,STEM,4.9,4.6,7.6,5,91.3,No,5,2.97,First Class
+11440,Business,2.9,4.9,7.9,0,81.2,Yes,5,2.75,Pass
+11441,Arts,1.2,2.1,8.0,1,80.5,Yes,4,2.24,Pass
+11442,STEM,4.2,3.4,7.7,5,90.3,No,2,3.55,Distinction
+11443,Business,2.7,7.2,7.1,5,79.4,No,2,2.67,Pass
+11444,Humanities,2.1,6.4,8.1,0,88.7,No,5,2.66,Pass
+11445,Business,2.8,4.7,8.0,0,83.2,No,3,2.86,First Class
+11446,STEM,3.3,5.2,7.7,1,84.4,No,5,2.83,First Class
+11447,Business,2.8,4.3,6.8,5,80.8,No,4,2.69,Pass
+11448,Business,0.9,7.2,7.1,1,84.5,Yes,7,2.39,Pass
+11449,Arts,4.6,4.4,8.2,2,97.3,No,5,3.52,Distinction
+11450,Business,5.0,5.2,7.5,3,91.2,Yes,5,3.39,First Class
+11451,Humanities,4.3,6.9,7.7,0,83.7,No,6,3.2,First Class
+11452,Humanities,2.1,3.4,9.1,2,89.1,Yes,4,2.6,Pass
+11453,Business,3.3,7.6,7.9,1,84.6,No,5,2.9,First Class
+11454,Humanities,3.5,2.0,8.1,4,91.7,No,4,3.05,First Class
+11455,STEM,4.2,7.7,6.8,1,90.3,No,5,3.17,First Class
+11456,Arts,4.3,4.1,5.9,3,75.4,No,5,3.1,First Class
+11457,Business,2.6,4.4,7.6,3,81.1,No,3,2.74,Pass
+11458,Business,3.6,1.4,7.9,1,90.1,No,3,3.0,First Class
+11459,STEM,4.0,4.0,8.0,0,87.5,No,4,3.15,First Class
+11460,Business,5.2,2.9,7.7,2,84.2,No,6,2.92,First Class
+11461,STEM,4.3,3.7,7.5,1,84.7,Yes,3,3.11,First Class
+11462,Business,4.4,4.6,6.3,3,79.7,Yes,4,3.0,First Class
+11463,STEM,3.6,6.5,6.7,3,86.0,Yes,6,2.74,Pass
+11464,Business,5.2,5.2,7.8,2,97.1,Yes,5,3.55,Distinction
+11465,Arts,4.0,5.4,8.7,2,90.0,No,5,2.92,First Class
+11466,STEM,2.5,2.8,7.9,2,93.7,Yes,3,2.92,First Class
+11467,Arts,5.2,3.2,8.0,3,91.8,Yes,3,3.42,First Class
+11468,Humanities,4.3,8.0,7.7,2,91.3,Yes,7,3.27,First Class
+11469,Business,3.0,3.5,7.3,1,93.5,No,4,2.97,First Class
+11470,Business,2.9,7.8,7.4,1,87.0,No,6,2.92,First Class
+11471,Humanities,3.9,4.4,7.1,2,85.9,No,4,3.11,First Class
+11472,Business,4.1,4.8,8.2,2,91.0,No,3,3.18,First Class
+11473,Business,3.7,6.7,7.4,2,92.3,Yes,6,2.84,First Class
+11474,Humanities,3.9,7.1,7.5,0,84.7,No,6,2.71,Pass
+11475,STEM,5.5,4.6,7.0,3,85.8,No,7,3.22,First Class
+11476,Business,4.8,4.1,8.1,1,88.3,Yes,3,3.18,First Class
+11477,Business,3.7,4.7,9.1,1,89.8,No,5,3.16,First Class
+11478,Business,4.6,5.4,6.8,2,90.7,No,4,3.35,First Class
+11479,Business,2.3,6.4,7.2,1,79.0,No,6,2.54,Pass
+11480,Humanities,4.0,4.8,7.7,2,94.4,No,6,2.94,First Class
+11481,Business,5.7,5.9,7.9,2,86.2,Yes,3,3.47,First Class
+11482,STEM,3.2,7.7,6.8,2,84.8,Yes,6,2.67,Pass
+11483,Humanities,2.5,5.5,5.6,2,81.4,Yes,5,2.56,Pass
+11484,STEM,2.7,5.4,8.5,1,96.1,Yes,4,2.83,First Class
+11485,STEM,2.2,2.1,8.6,1,85.6,Yes,4,2.71,Pass
+11486,STEM,2.6,1.0,7.0,4,81.7,No,4,2.88,First Class
+11487,STEM,3.1,5.5,7.1,2,89.1,Yes,5,2.89,First Class
+11488,Business,1.8,4.6,8.8,2,87.3,No,4,2.59,Pass
+11489,STEM,3.5,3.9,8.8,0,85.5,No,4,2.73,Pass
+11490,Humanities,4.6,5.2,8.1,2,90.9,No,5,3.28,First Class
+11491,STEM,2.4,4.7,7.6,2,81.6,No,4,2.6,Pass
+11492,STEM,5.3,6.8,7.3,2,86.4,No,7,3.21,First Class
+11493,STEM,4.1,5.0,7.5,3,78.9,No,5,2.87,First Class
+11494,STEM,4.7,3.5,8.5,1,82.4,No,4,3.25,First Class
+11495,Humanities,2.7,6.6,6.8,1,92.5,No,5,2.86,First Class
+11496,Business,4.5,4.4,7.0,3,94.0,No,4,3.25,First Class
+11497,Humanities,2.2,5.7,8.2,4,84.9,Yes,5,2.75,Pass
+11498,Humanities,4.6,3.9,7.6,0,94.1,No,3,3.64,Distinction
+11499,STEM,3.7,3.6,8.7,2,85.8,No,2,3.2,First Class
+11500,Business,4.2,5.0,7.1,1,86.0,No,4,3.06,First Class
